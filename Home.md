@@ -1,5 +1,5 @@
 Welcome to the movabletype-sdk-js wiki!
 
-## DataAPI SDK developer's guide
-* [[English|DataAPI SDK english developer guide]]
-* [[Japanese|DataAPI SDK japanese developer guide]]
+## DataAPI SDK API reference
+* [[English|DataAPI SDK english API reference]]
+* [[Japanese|DataAPI SDK japanese API reference]]

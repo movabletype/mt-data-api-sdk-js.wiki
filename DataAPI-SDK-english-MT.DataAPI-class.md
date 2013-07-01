@@ -334,20 +334,22 @@ api.createEntry(site, data, function(response) {
 
 ### Endpoint methods - Entry
 
-#### listEntries ( siteId  [params]  [callback] ) XMLHttpRequest
+#### listEntries
 
 Retrieve a list of entries.
-
-This method make the following request.
-`GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries`
+```text
+GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries
+```
 
 ##### Parameters
-* siteId (Number | Object | Function) Site ID
-* params (Object) Options
-* callback (Function)
+| Name | Type | Required | Description |
+|:-----|:-----|:--------:|:------------|
+| siteId   | Number &#124; Object &#124; Function | yes | Site ID |
+| params   | Object                       | no | Options |
+| callback | Function                     | no |         |
 
 ##### Returns
-* XMLHttpRequest A XMLHttpRequest object
+A XMLHttpRequest object
 
 ##### Example
 ```javascript

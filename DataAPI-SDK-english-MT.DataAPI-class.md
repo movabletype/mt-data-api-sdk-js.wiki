@@ -334,4 +334,49 @@ api.createEntry(site, data, function(response) {
 
 ### Endpoint methods - Entry
 
+#### listEntries ( siteId  [params]  [callback] ) XMLHttpRequest
+
+Retrieve a list of entries.
+
+This method make the following request.
+`GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries`
+
+##### Parameters
+* siteId (Number | Object | Function) Site ID
+* params (Object) Options
+* callback (Function)
+
+##### Returns
+* XMLHttpRequest A XMLHttpRequest object
+
+##### Example
+```javascript
+api.listEntries(siteId, function(response) {
+  if (response.error) {
+    // Handle error
+    return;
+  }
+
+  // Do stuff
+});
+````
+
+Or
+
+```javascript
+var params = {
+  search: "QUERY",
+  searchFields: "title,body",
+  fields: "title,permalink,date"
+};
+api.listEntries(siteId, params, function(response) {
+  if (response.error) {
+    // Handle error
+    return;
+  }
+
+  // Do stuff
+});
+````
+
 # Events

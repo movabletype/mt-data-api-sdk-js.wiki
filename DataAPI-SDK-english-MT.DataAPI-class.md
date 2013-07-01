@@ -17,55 +17,59 @@ The MT.DataAPI is a client class for accessing to the Movable Type DataAPI.
 
 You can fetch public data (e.g. published entry), without authorization.
 
-    var api = new DataAPI({
-      baseUrl:  "https://your-host/your-mt-api.cgi",
-      clientId: "your-client-id"
-    });
-    
-    api.listEntries(siteId, function(response) {
-      if (response.error) {
-        // Handle error
-        return;
-      }
+```javascript
+var api = new DataAPI({
+  baseUrl:  "https://your-host/your-mt-api.cgi",
+  clientId: "your-client-id"
+});
 
-      for (var i = 0; i < response.items; i++) {
-          var entry = response.items[i];
-          // Render an entry
-      }
-    });
+api.listEntries(siteId, function(response) {
+  if (response.error) {
+    // Handle error
+    return;
+  }
+
+  for (var i = 0; i < response.items; i++) {
+      var entry = response.items[i];
+      // Render an entry
+  }
+});
+```
 
 ## Fetch private data
 
 You can fetch private data, with authorization.
 
-    var api = new DataAPI({
-      baseUrl:  "https://your-host/your-mt-api.cgi",
-      clientId: "your-client-id"
-    });
-    
-    api.on("authorizationRequired", function(response) {
-      // You will return to current URL after authorization succeeded.
-      location.href = api.getAuthorizationUrl(location.href);
-    });
-    
-    // This request requires authorization.
-    // If not authorized yet, a DataAPI object triggers the "authorizationRequired" event.
-    api.getUser('me', function(response) {
-        // Render user data
-    });
-    
-    api.listEntries(siteId, {status: 'Draft'}, function(response) {
-      if (response.error) {
-        // Handle error
-        return;
-      }
+```javascript
+var api = new DataAPI({
+  baseUrl:  "https://your-host/your-mt-api.cgi",
+  clientId: "your-client-id"
+});
 
-      // Fetched a list of drafts if you have a permission reading these.
-      for (var i = 0; i < response.items; i++) {
-          var entry = response.items[i];
-          // Render an entry
-      }
-    });
+api.on("authorizationRequired", function(response) {
+  // You will return to current URL after authorization succeeded.
+  location.href = api.getAuthorizationUrl(location.href);
+});
+
+// This request requires authorization.
+// If not authorized yet, a DataAPI object triggers the "authorizationRequired" event.
+api.getUser('me', function(response) {
+    // Render user data
+});
+
+api.listEntries(siteId, {status: 'Draft'}, function(response) {
+  if (response.error) {
+    // Handle error
+    return;
+  }
+
+  // Fetched a list of drafts if you have a permission reading these.
+  for (var i = 0; i < response.items; i++) {
+      var entry = response.items[i];
+      // Render an entry
+  }
+});
+```
 
 # Constructor
 
@@ -85,35 +89,43 @@ You can pass a method parameter by various format.
 
 ##### By the number
 
-    var siteId = 1;
-    api.listEntries(siteId, function(response) {
-      // Do stuff
-    });
+```javascript
+var siteId = 1;
+api.listEntries(siteId, function(response) {
+  // Do stuff
+});
+```
 
 ##### By the object
 
-    var site = {
-      id: 1
-    };
-    api.listEntries(site, function(response) {
-      // Do stuff
-    });
+```javascript
+var site = {
+  id: 1
+};
+api.listEntries(site, function(response) {
+  // Do stuff
+});
+```
 
 ##### By the function
 
-    var siteId = function() { return 1 };
-    api.listEntries(siteId, function(response) {
-      // Do stuff
-    });
+```javascript
+var siteId = function() { return 1 };
+api.listEntries(siteId, function(response) {
+  // Do stuff
+});
+```
 
 ##### By the function through the object
 
-    var site = {
-      id: function() { return 1 }
-    };
-    api.listEntries(site, function(response) {
-        // Do stuff
-    });
+```javascript
+var site = {
+  id: function() { return 1 }
+};
+api.listEntries(site, function(response) {
+  // Do stuff
+});
+```
 
 #### Query parameters and request body
 
@@ -121,40 +133,48 @@ You can pass query parameters and request body by various format.
 
 ##### By the string
 
-    var query = 'search=QUERY';
-    api.listEntries(site, query, function(response) {
-      // Do stuff
-    });
+```javascript
+var query = 'search=QUERY';
+api.listEntries(site, query, function(response) {
+  // Do stuff
+});
+```
 
 ##### By the object
 
-    var query = {
-      search: 'QUERY'
-    };
-    api.listEntries(site, query, function(response) {
-      // Do stuff
-    });
+```javascript
+var query = {
+  search: 'QUERY'
+};
+api.listEntries(site, query, function(response) {
+  // Do stuff
+});
+```
 
 ##### By the HTMLFormElement object
 
-    <form id="search-form">
-      <input type="text" name="search" />
-    </form>
-    <script type="text/javascript">
-    var query = document.getElementById('search-form');
-    api.listEntries(site, query, function(response) {
-      // Do stuff
-    });
-    </script>
+```html
+<form id="search-form">
+  <input type="text" name="search" />
+</form>
+<script type="text/javascript">
+var query = document.getElementById('search-form');
+api.listEntries(site, query, function(response) {
+  // Do stuff
+});
+</script>
+```
 
 ##### By the FormData object
 
-    // This code requires that your browser had implemented FormData.
-    var query = new FormData();
-    query.append('search', 'query');
-    api.listEntries(site, query, function(response) {
-      // Do stuff
-    });
+```javascript
+// This code requires that your browser had implemented FormData.
+var query = new FormData();
+query.append('search', 'query');
+api.listEntries(site, query, function(response) {
+  // Do stuff
+});
+```
 
 #### Resource in request body
 
@@ -162,38 +182,44 @@ You can pass a resource to create or update by various format.
 
 ##### By the object
 
-    // The resource data does not require strictness.
-    // Requires only values you want to create or to update.
-    // Allows including Unnecessary value.
-    var data = {
-        title: 'TITLE',
-        body: 'BODY'
-    };
-    api.updateEntry(site, entryId, data, function(response) {
-      // Do stuff
-    });
+```javascript
+// The resource data does not require strictness.
+// Requires only values you want to create or to update.
+// Allows including Unnecessary value.
+var data = {
+  title: 'TITLE',
+  body: 'BODY'
+};
+api.updateEntry(site, entryId, data, function(response) {
+  // Do stuff
+});
+```
 
 Or, you can simplly pass the data that had been retrieved from API.
 
-    api.getEntry(site, entryId, function(entry) {
-      entry.title = 'UPDATED TITLE';
-      api.updateEntry(site, entryId, entry, function(response) {
-        // Do stuff
-      });
-    });
+```javascript
+api.getEntry(site, entryId, function(entry) {
+  entry.title = 'UPDATED TITLE';
+  api.updateEntry(site, entryId, entry, function(response) {
+    // Do stuff
+  });
+});
+```
 
 ##### By the HTMLFormElement
 
-    <form id="entry-form">
-      <input type="text" name="title" />
-      <textarea name="body" />
-    </form>
-    <script type="text/javascript">
-    var data = document.getElementById('entry-form');
-    api.createEntry(site, data, function(response) {
-      // Do stuff
-    });
-    </script>
+```html
+<form id="entry-form">
+  <input type="text" name="title" />
+  <textarea name="body" />
+</form>
+<script type="text/javascript">
+var data = document.getElementById('entry-form');
+api.createEntry(site, data, function(response) {
+  // Do stuff
+});
+</script>
+```
 
 #### Send a file
 
@@ -201,96 +227,110 @@ You can pass a file by various format.
 
 However, you must not forget that in every way, you can not open file selection using JavaScript in IE. The following code makes a security error in IE.
 
-    <form>
-      <input type="file" name="file" id="file" />
-    </form>
-    <a href="#" id="select-file">Select file</a>
-    <script type="text/javascript">
-    document.getElementById("select-file").onclick = function() {
-      getElementById("file").click();
-      return false;
-    };
-    
-    var data = {
-      file: getElementById("file").files[0],
-    };
-    api.uploadAsset(siteId, data, function(response) {
-      if (response.error) {
-        // Handle error
-        return;
-      }
+```html
+<form>
+  <input type="file" name="file" id="file" />
+</form>
+<a href="#" id="select-file">Select file</a>
+<script type="text/javascript">
+document.getElementById("select-file").onclick = function() {
+  getElementById("file").click();
+  return false;
+};
 
-      // Do stuff
-    });
-    </script>
+var data = {
+  file: getElementById("file").files[0],
+};
+api.uploadAsset(siteId, data, function(response) {
+  if (response.error) {
+    // Handle error
+    return;
+  }
+
+  // Do stuff
+});
+</script>
+```
 
 You should rewrite these cases as follows.
 
-    <form>
-      <input type="file" name="file" id="file" />
-    </form>
-    <label for="file">Select file</label>
-    <script type="text/javascript">
-    var data = {
-      file: getElementById("file").files[0],
-    };
-    api.uploadAsset(siteId, data, function(response) {
-      if (response.error) {
-        // Handle error
-        return;
-      }
+```html
+<form>
+  <input type="file" name="file" id="file" />
+</form>
+<label for="file">Select file</label>
+<script type="text/javascript">
+var data = {
+  file: getElementById("file").files[0],
+};
+api.uploadAsset(siteId, data, function(response) {
+  if (response.error) {
+    // Handle error
+    return;
+  }
 
-      // Do stuff
-    });
-    </script>
+  // Do stuff
+});
+</script>
+```
 
 ##### By the File object
 
-    var data = {
-      file: getElementById('file-input').files[0]
-    };
-    api.uploadAsset(siteId, data, function(response) {
-      // Do stuff
-    });
+```javascript
+var data = {
+  file: getElementById('file-input').files[0]
+};
+api.uploadAsset(siteId, data, function(response) {
+  // Do stuff
+});
+```
 
 ##### By the HTMLInputElement
 
-    var data = {
-      file: getElementById('file-input')
-    };
-    api.uploadAsset(siteId, data, function(response) {
-      // Do stuff
-    });
+```javascript
+var data = {
+  file: getElementById('file-input')
+};
+api.uploadAsset(siteId, data, function(response) {
+  // Do stuff
+});
+```
 
 ##### By the HTMLFormElement
 
-    <form id="asset-form">
-      <input type="file" name="file" />
-    </form>
-    <script type="text/javascript">
-    var data = document.getElementById('asset-form');
-    api.createEntry(site, data, function(response) {
-      // Do stuff
-    });
-    </script>
+```html
+<form id="asset-form">
+  <input type="file" name="file" />
+</form>
+<script type="text/javascript">
+var data = document.getElementById('asset-form');
+api.createEntry(site, data, function(response) {
+  // Do stuff
+});
+</script>
+```
 
 #### Response object
 
 ##### When succeeded
 
-    api.createEntry(site, data, function(response) {
-      console.log(response); // Response data
-    });
+```javascript
+api.createEntry(site, data, function(response) {
+  console.log(response); // Response data
+});
+```
 
 ##### When error
 
-    api.createEntry(site, data, function(response) {
-      if (response.error) {
-        console.log(response.error.code);    // The HTTP response code
-        console.log(response.error.message); // The error message
-        console.log(response.error.data);    // If current error has some optional data
-      }
-    });
+```javascript
+api.createEntry(site, data, function(response) {
+  if (response.error) {
+    console.log(response.error.code);    // The HTTP response code
+    console.log(response.error.message); // The error message
+    console.log(response.error.data);    // If current error has some optional data
+  }
+});
+```
 
 ### Endpoint methods - Entry
 

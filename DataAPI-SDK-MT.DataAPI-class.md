@@ -1,7 +1,10 @@
+# Index
+* [Overview](DataAPI SDK MT.DataAPI class#overview)
+* [Constructor](DataAPI SDK MT.DataAPI class#constructor)
 
-[Constructor](#constructor)
+# Overview
 
-## Constructor
+# Constructor
 
 ## Static methods
 

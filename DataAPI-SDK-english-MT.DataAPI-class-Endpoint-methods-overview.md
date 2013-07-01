@@ -1,5 +1,7 @@
 # Method paramaters
 
+The `:site_id` is called a method parameter for the `/:site_id/entries` endpoint.
+
 You can pass a method parameter by various format.
 
 ## By the number

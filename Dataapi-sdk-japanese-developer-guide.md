@@ -1,0 +1,1 @@
+MT.DataAPIはMovable Type DataAPIにアクセスするためのクラスです。

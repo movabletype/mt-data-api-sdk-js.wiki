@@ -1,3 +1,3 @@
 API reference
 
-* [[MT.DataAPI class|DataAPI SDK MT.DataAPI class]]
+* [[MT.DataAPI class|DataAPI SDK english MT.DataAPI class]]

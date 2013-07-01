@@ -361,7 +361,7 @@ api.listEntries(siteId, function(response) {
 
   // Do stuff
 });
-````
+```
 
 Or
 
@@ -379,7 +379,7 @@ api.listEntries(siteId, params, function(response) {
 
   // Do stuff
 });
-````
+```
 
 
 #### listEndpoints

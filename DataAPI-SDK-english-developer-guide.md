@@ -1,0 +1,1 @@
+The MT.DataAPI is a client class for accessing to the Movable Type DataAPI.

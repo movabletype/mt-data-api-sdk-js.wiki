@@ -2,6 +2,7 @@ The MT.DataAPI is a client class for accessing to the Movable Type DataAPI.
 
 * [[Basic usage|DataAPI SDK english MT.DataAPI class Basic usage]]
 * [[Constructor|DataAPI SDK english MT.DataAPI class Constructor]]
+
 * Static methods<br />
   [[on|DataAPI SDK english MT.DataAPI class Static method on]] |
   [[off|DataAPI SDK english MT.DataAPI class Static method off]] |
@@ -11,8 +12,8 @@ The MT.DataAPI is a client class for accessing to the Movable Type DataAPI.
   [[getDefaultSessionStore|DataAPI SDK english MT.DataAPI class Static method getDefaultSessionStore]]
 
 * Instance methods
-    * Endpoint
-        * [[Overview|DataAPI SDK english MT.DataAPI class Endpoint methods overview]]
+    * Accessing API endpoint<br />
+      [[Overview|DataAPI SDK english MT.DataAPI class Endpoint methods overview]]
         * Authentication<br />
           [[authenticate|DataAPI SDK english MT.DataAPI class Endpoint method authenticate]] |
           [[getToken|DataAPI SDK english MT.DataAPI class Endpoint method getToken]] |
@@ -31,7 +32,7 @@ The MT.DataAPI is a client class for accessing to the Movable Type DataAPI.
           [[updateEntry|DataAPI SDK english MT.DataAPI class Endpoint method updateEntry]] |
           [[deleteEntry|DataAPI SDK english MT.DataAPI class Endpoint method deleteEntry]]
         * Category<br />
-            * [[listCategories|DataAPI SDK english MT.DataAPI class Endpoint method listCategories]]
+          [[listCategories|DataAPI SDK english MT.DataAPI class Endpoint method listCategories]]
         * Comment<br />
           [[listComments|DataAPI SDK english MT.DataAPI class Endpoint method listComments]] |
           [[listCommentsForEntry|DataAPI SDK english MT.DataAPI class Endpoint method listCommentsForEntry]] |
@@ -60,7 +61,7 @@ The MT.DataAPI is a client class for accessing to the Movable Type DataAPI.
           [[listStatsVisitsForDate|DataAPI SDK english MT.DataAPI class Endpoint method listStatsVisitsForDate]]
         * System<br />
           [[listEndpoints|DataAPI SDK english MT.DataAPI class Endpoint method listEndpoints]]
-    * Core<br />
+    * Manipulating DataAPI object<br />
       [[getAuthorizationUrl|DataAPI SDK english MT.DataAPI class Core method getAuthorizationUrl]] |
       [[getVersion|DataAPI SDK english MT.DataAPI class Core method getVersion]] |
       [[getAppKey|DataAPI SDK english MT.DataAPI class Core method getAppKey]] |

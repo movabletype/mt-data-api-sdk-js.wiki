@@ -10,8 +10,8 @@ Execute function with specified options.
 |endpoint | String | yes | Endpoint to request|
 |queryParameter | String &#124; Object | no| |
 |requestData | String &#124; Object &#124; HTMLFormElement &#124; FormData | no| |
-|requestData.{requires-json-text}|String &#124; Object &#124; HTMLFormElement | no | Can specify json-text value by string or object or HTMLFormElement. Serialize automatically if object or HTMLFormElement is passed.|
-|requestData.{requires-file}|HTMLInputElement &#124; File | no | Can specify file value by HTMLInputElement or File object.|
+|requestData.{the-key-requires-json-text}|String &#124; Object &#124; HTMLFormElement | no | Can specify json-text value by string or object or HTMLFormElement. Serialize automatically if object or HTMLFormElement is passed.|
+|requestData.{the-key-requires-file}|HTMLInputElement &#124; File | no | Can specify file value by HTMLInputElement or File object.|
 |callback | Function | no| |
 
 

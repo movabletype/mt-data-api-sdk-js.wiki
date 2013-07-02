@@ -1,4 +1,4 @@
-# Overview about methods accessing API endpoint
+# Overview - Accessing API endpoint
 
 ## Method paramaters
 

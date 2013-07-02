@@ -17,3 +17,7 @@ Deregister callback from instance.
 ```javascript
 api.off(eventName, callback);
 ```
+
+## See also
+
+[[Events|DataAPI SDK english MT.DataAPI class#wiki-Events]]

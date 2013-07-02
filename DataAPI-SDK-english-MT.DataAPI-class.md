@@ -87,7 +87,7 @@ The MT.DataAPI is a client class for accessing to the Movable Type DataAPI.
       [[generateEndpointMethods|DataAPI SDK english MT.DataAPI class Core method generateEndpointMethods]] |
       [[loadEndpoints|DataAPI SDK english MT.DataAPI class Core method loadEndpoints]]
 
-* Events<br />
+* Events<br /><a id="Events"></a>
   [[initialize|DataAPI SDK english MT.DataAPI class Event initialize]] |
   [[error|DataAPI SDK english MT.DataAPI class Event error]] |
   [[authorizationRequired|DataAPI SDK english MT.DataAPI class Event authorizationRequired]]

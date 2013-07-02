@@ -5,10 +5,12 @@ Invalidate current access token. This is not logout. If the browser has active s
 DELETE https://your-host/your-mt-api.cgi/v1/token
 ```
  
+
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
 |callback|Function|no| |
+
 
 
 ## Returns

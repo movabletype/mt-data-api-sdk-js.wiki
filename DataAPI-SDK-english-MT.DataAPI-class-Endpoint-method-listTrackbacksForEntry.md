@@ -5,6 +5,7 @@ Retrieve a list of trackback pings for an entry.
 GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id/trackbacks
 ```
  
+
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
@@ -12,6 +13,7 @@ GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id/trackb
 |entryId|Number&#124;Object&#124;Function|yes|Entry ID|
 |params|Object|no|Options|
 |callback|Function|no| |
+
 
 
 ## Returns

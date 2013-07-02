@@ -2,11 +2,13 @@
 
 Execute function with specified options.
  
+
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
 |option|Option|yes|Option to overwrite|
 |func|Function|yes|Function to execute|
+
 
 
 ## Returns

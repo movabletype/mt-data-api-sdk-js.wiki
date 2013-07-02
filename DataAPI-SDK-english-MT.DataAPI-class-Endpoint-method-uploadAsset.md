@@ -5,11 +5,13 @@ Upload a file.
 POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/assets/upload
 ```
  
+
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
 |siteId|Number&#124;Object&#124;Function|yes|Site ID|
 |callback|Function|no| |
+
 
 
 ## Returns

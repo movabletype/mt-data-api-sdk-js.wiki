@@ -2,9 +2,6 @@
 
 Get application key of this object.
  
-## Parameters
-| Name | Type | Required | Description |
-|:-----|:-----|:--------:|:------------|
 
 
 ## Returns

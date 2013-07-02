@@ -5,6 +5,7 @@ Update an entry.
 PUT https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id
 ```
  
+
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
@@ -12,6 +13,7 @@ PUT https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id
 |entryId|Number&#124;Object&#124;Function|yes|Entry ID|
 |entryData|Object&#124;HTMLFormElement|yes|A entry data|
 |callback|Function|no| |
+
 
 
 ## Returns

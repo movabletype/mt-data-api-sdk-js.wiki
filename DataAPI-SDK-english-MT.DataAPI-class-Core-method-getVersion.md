@@ -2,9 +2,6 @@
 
 Get API version.
  
-## Parameters
-| Name | Type | Required | Description |
-|:-----|:-----|:--------:|:------------|
 
 
 ## Returns

@@ -2,6 +2,7 @@
 
 Execute function with specified options.
  
+
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
@@ -12,6 +13,7 @@ Execute function with specified options.
 |requestData.{requires-json-text}|String&#124;Object&#124;HTMLFormElement|no|Can specify json-text value by string or object or HTMLFormElement. Serialize automatically if object or HTMLFormElement is passed.|
 |requestData.{requires-file}|HTMLInputElement&#124;File|no|Can specify file value by HTMLInputElement or File object.|
 |callback|Function|no| |
+
 
 
 ## Returns

@@ -5,6 +5,7 @@ Create a new comment.
 POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id/comments
 ```
  
+
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
@@ -12,6 +13,7 @@ POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id/comme
 |entryId|Number&#124;Object&#124;Function|yes|Entry ID|
 |commentData|Object&#124;HTMLFormElement|yes|A comment data|
 |callback|Function|no| |
+
 
 
 ## Returns

@@ -2,10 +2,12 @@
 
 Get format by MIME Type.
  
+
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
 |mimeType|String|yes|MIME Type|
+
 
 
 ## Returns

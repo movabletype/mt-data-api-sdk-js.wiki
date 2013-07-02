@@ -5,10 +5,12 @@ Invalidate current session. This is like logout.
 DELETE https://your-host/your-mt-api.cgi/v1/authentication
 ```
  
+
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
 |callback|Function|no| |
+
 
 
 ## Returns

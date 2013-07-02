@@ -2,6 +2,7 @@
 
 Register formats that serialize data.
  
+
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
@@ -11,6 +12,7 @@ Register formats that serialize data.
 |spec.mimeType|String|yes|MIME type|
 |spec.serialize|String|yes||
 |spec.unserialize|String|yes||
+
 
 
 

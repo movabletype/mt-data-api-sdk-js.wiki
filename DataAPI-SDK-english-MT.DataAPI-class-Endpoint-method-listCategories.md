@@ -5,12 +5,14 @@ Retrieve a list of categories.
 GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/categories
 ```
  
+
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
 |siteId|Number&#124;Object&#124;Function|yes|Site ID|
 |params|Object|no|Options|
 |callback|Function|no| |
+
 
 
 ## Returns

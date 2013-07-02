@@ -5,6 +5,7 @@ Retrieve a trackback ping.
 GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/trackbacks/:ping_id
 ```
  
+
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
@@ -12,6 +13,7 @@ GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/trackbacks/:ping_id
 |trackbackPingId|Number&#124;Object&#124;Function|yes|TrackbackPing ID|
 |params|Object|no|Options|
 |callback|Function|no| |
+
 
 
 ## Returns

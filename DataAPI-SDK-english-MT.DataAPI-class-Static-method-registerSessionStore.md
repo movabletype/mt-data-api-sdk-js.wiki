@@ -2,6 +2,7 @@
 
 Register session store.
  
+
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
@@ -10,6 +11,7 @@ Register session store.
 |spec.save|String|yes||
 |spec.restore|String|yes||
 |spec.dispose|String|yes||
+
 
 
 

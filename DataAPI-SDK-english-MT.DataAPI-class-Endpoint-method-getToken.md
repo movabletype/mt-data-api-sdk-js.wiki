@@ -5,10 +5,12 @@ Get a new access token related to current session.
 POST https://your-host/your-mt-api.cgi/v1/token
 ```
  
+
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
 |callback|Function|no| |
+
 
 
 ## Returns

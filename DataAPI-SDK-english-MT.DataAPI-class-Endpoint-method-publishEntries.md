@@ -5,10 +5,12 @@ Rebuild the static archives.
 GET https://your-host/your-mt-api.cgi/v1/publish/entries
 ```
  
+
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
 |callback|Function|no| |
+
 
 
 ## Returns

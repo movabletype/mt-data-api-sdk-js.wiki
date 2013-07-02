@@ -5,12 +5,14 @@ Retrieve a list of permissions for an user.
 GET https://your-host/your-mt-api.cgi/v1/users/:user_id/permissions
 ```
  
+
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
 |userId|Number&#124;Object&#124;Function|yes|User ID|
 |params|Object|no|Options|
 |callback|Function|no| |
+
 
 
 ## Returns

@@ -2,9 +2,6 @@
 
 Get authorization request header.
  
-## Parameters
-| Name | Type | Required | Description |
-|:-----|:-----|:--------:|:------------|
 
 
 ## Returns

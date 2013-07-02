@@ -2,6 +2,7 @@
 
 Store token data via current session store.
  
+
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
@@ -10,6 +11,7 @@ Store token data via current session store.
 |tokenData.expiresIn|String|yes|The number of seconds
     until access token becomes invalid|
 |tokenData.sessionId|String|yes|[optional] session ID|
+
 
 
 

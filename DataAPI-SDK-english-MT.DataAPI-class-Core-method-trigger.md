@@ -3,10 +3,12 @@
 Trigger event.
 First, run class level callbacks. Then, run instance level callbacks.
  
+
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
 |key|String|yes|Event name|
+
 
 
 

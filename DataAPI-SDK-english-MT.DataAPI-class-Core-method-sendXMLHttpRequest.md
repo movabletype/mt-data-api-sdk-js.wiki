@@ -2,6 +2,7 @@
 
 Send request to specified URL with params via XMLHttpRequest.
  
+
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
@@ -9,6 +10,7 @@ Send request to specified URL with params via XMLHttpRequest.
 |method|String|yes|Request method|
 |url|String|yes|Request URL|
 |params|String&#124;FormData|yes|Parameters to send with request|
+
 
 
 ## Returns

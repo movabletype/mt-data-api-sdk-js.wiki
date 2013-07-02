@@ -5,10 +5,12 @@ Create a new session and access token. This is like login.
 POST https://your-host/your-mt-api.cgi/v1/authentication
 ```
  
+
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
 |callback|Function|no| |
+
 
 
 ## Returns

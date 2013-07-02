@@ -2,12 +2,14 @@
 
 Bind parameters to route spec.
  
+
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
 |route|String|yes|Specification of route|
 |params|Object|yes|parameters|
 |params.{key}|Number&#124;Object&#124;Function|yes|Value to bind|
+
 
 
 ## Returns

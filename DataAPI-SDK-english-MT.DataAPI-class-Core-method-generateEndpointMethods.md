@@ -2,11 +2,13 @@
 
 Generate methods to access endpoint.
  
+
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
 |endpoints|Array.Object|yes|Endpoints to register|
 |endpoints.{i}|Object|yes||
+
 
 
 

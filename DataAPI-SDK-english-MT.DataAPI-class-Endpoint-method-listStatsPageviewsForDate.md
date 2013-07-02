@@ -5,11 +5,13 @@ Retrieve a list of pageviews stats for each date.
 GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/stats/date/pageviews
 ```
  
+
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
 |siteId|Number&#124;Object&#124;Function|yes|Site ID|
 |callback|Function|no| |
+
 
 
 ## Returns

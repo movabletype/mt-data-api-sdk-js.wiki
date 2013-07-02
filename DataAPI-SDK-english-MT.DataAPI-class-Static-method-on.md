@@ -13,4 +13,10 @@ Register callback to class.
 
 
 
-
+## Example
+```javascript
+var callback = function() {
+  // Do stuff
+};
+DataAPI.on(eventName, callback);
+```

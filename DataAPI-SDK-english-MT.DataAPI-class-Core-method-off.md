@@ -13,4 +13,7 @@ Deregister callback from instance.
 
 
 
-
+## Example
+```javascript
+api.off(eventName, callback);
+```

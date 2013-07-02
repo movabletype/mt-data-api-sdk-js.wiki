@@ -13,4 +13,10 @@ Register callback to instance.
 
 
 
-
+## Example
+```javascript
+var callback = function() {
+  // Do stuff
+};
+api.on(eventName, callback);
+```

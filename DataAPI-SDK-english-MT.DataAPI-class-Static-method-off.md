@@ -13,4 +13,7 @@ Deregister callback from class.
 
 
 
-
+## Example
+```javascript
+DataAPI.off(eventName, callback);
+```

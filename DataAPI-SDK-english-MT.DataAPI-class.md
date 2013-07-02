@@ -63,29 +63,29 @@ The MT.DataAPI is a client class for accessing to the Movable Type DataAPI.
           [[listEndpoints|DataAPI SDK english MT.DataAPI class Endpoint method listEndpoints]]
     * Manipulating DataAPI object<br />
       [[getAuthorizationUrl|DataAPI SDK english MT.DataAPI class Core method getAuthorizationUrl]] |
+      [[withOptions|DataAPI SDK english MT.DataAPI class Core method withOptions]] |
+      [[on|DataAPI SDK english MT.DataAPI class Core method on]] |
+      [[off|DataAPI SDK english MT.DataAPI class Core method off]] |
+      [[loadEndpoints|DataAPI SDK english MT.DataAPI class Core method loadEndpoints]] |
+      [[generateEndpointMethods|DataAPI SDK english MT.DataAPI class Core method generateEndpointMethods]] |
+      [[request|DataAPI SDK english MT.DataAPI class Core method request]] |
+      [[trigger|DataAPI SDK english MT.DataAPI class Core method trigger]] |
       [[getVersion|DataAPI SDK english MT.DataAPI class Core method getVersion]] |
       [[getAppKey|DataAPI SDK english MT.DataAPI class Core method getAppKey]] |
       [[findFormat|DataAPI SDK english MT.DataAPI class Core method findFormat]] |
       [[getCurrentFormat|DataAPI SDK english MT.DataAPI class Core method getCurrentFormat]] |
       [[serializeData|DataAPI SDK english MT.DataAPI class Core method serializeData]] |
       [[unserializeData|DataAPI SDK english MT.DataAPI class Core method unserializeData]] |
+      [[storeTokenData|DataAPI SDK english MT.DataAPI class Core method storeTokenData]] |
+      [[getTokenData|DataAPI SDK english MT.DataAPI class Core method getTokenData]] |
       [[getCurrentSessionStore|DataAPI SDK english MT.DataAPI class Core method getCurrentSessionStore]] |
       [[saveSessionData|DataAPI SDK english MT.DataAPI class Core method saveSessionData]] |
       [[fetchSessionData|DataAPI SDK english MT.DataAPI class Core method fetchSessionData]] |
       [[removeSessionData|DataAPI SDK english MT.DataAPI class Core method removeSessionData]] |
-      [[storeTokenData|DataAPI SDK english MT.DataAPI class Core method storeTokenData]] |
-      [[getTokenData|DataAPI SDK english MT.DataAPI class Core method getTokenData]] |
       [[getAuthorizationHeader|DataAPI SDK english MT.DataAPI class Core method getAuthorizationHeader]] |
       [[bindEndpointParams|DataAPI SDK english MT.DataAPI class Core method bindEndpointParams]] |
       [[newXMLHttpRequest|DataAPI SDK english MT.DataAPI class Core method newXMLHttpRequest]] |
       [[sendXMLHttpRequest|DataAPI SDK english MT.DataAPI class Core method sendXMLHttpRequest]] |
-      [[withOptions|DataAPI SDK english MT.DataAPI class Core method withOptions]] |
-      [[request|DataAPI SDK english MT.DataAPI class Core method request]] |
-      [[on|DataAPI SDK english MT.DataAPI class Core method on]] |
-      [[off|DataAPI SDK english MT.DataAPI class Core method off]] |
-      [[trigger|DataAPI SDK english MT.DataAPI class Core method trigger]] |
-      [[generateEndpointMethods|DataAPI SDK english MT.DataAPI class Core method generateEndpointMethods]] |
-      [[loadEndpoints|DataAPI SDK english MT.DataAPI class Core method loadEndpoints]]
 
 * Events<br /><a id="Events"></a>
   [[initialize|DataAPI SDK english MT.DataAPI class Event initialize]] |

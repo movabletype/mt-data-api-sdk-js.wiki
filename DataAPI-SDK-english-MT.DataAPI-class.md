@@ -13,8 +13,6 @@ The MT.DataAPI is a client class for accessing to the Movable Type DataAPI.
 * Instance methods
     * Endpoint
         * [[Overview|DataAPI SDK english MT.DataAPI class Endpoint methods overview]]
-        * System
-            * [[listEndpoints|DataAPI SDK english MT.DataAPI class Endpoint method listEndpoints]]
         * Authentication
             * [[authenticate|DataAPI SDK english MT.DataAPI class Endpoint method authenticate]]
             * [[getToken|DataAPI SDK english MT.DataAPI class Endpoint method getToken]]
@@ -60,6 +58,8 @@ The MT.DataAPI is a client class for accessing to the Movable Type DataAPI.
             * [[listStatsVisitsForPath|DataAPI SDK english MT.DataAPI class Endpoint method listStatsVisitsForPath]]
             * [[listStatsPageviewsForDate|DataAPI SDK english MT.DataAPI class Endpoint method listStatsPageviewsForDate]]
             * [[listStatsVisitsForDate|DataAPI SDK english MT.DataAPI class Endpoint method listStatsVisitsForDate]]
+        * System
+            * [[listEndpoints|DataAPI SDK english MT.DataAPI class Endpoint method listEndpoints]]
     * Core
         * [[getAuthorizationUrl|DataAPI SDK english MT.DataAPI class Core method getAuthorizationUrl]]
         * [[getVersion|DataAPI SDK english MT.DataAPI class Core method getVersion]]

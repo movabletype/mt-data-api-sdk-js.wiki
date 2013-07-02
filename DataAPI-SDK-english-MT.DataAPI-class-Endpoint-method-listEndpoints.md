@@ -9,10 +9,10 @@ GET https://your-host/your-mt-api.cgi/v1/endpoints
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
-|params|Object|no| |
-|params.includeComponents|String|no|Comma separated component IDs to retrieve|
-|params.excludeComponents|String|no|Comma separated component IDs to exclude|
-|callback|Function|no| |
+|params | Object | no| |
+|params.includeComponents | String | no | Comma separated component IDs to retrieve|
+|params.excludeComponents | String | no | Comma separated component IDs to exclude|
+|callback | Function | no| |
 
 
 

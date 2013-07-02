@@ -9,11 +9,11 @@ POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id/comme
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
-|siteId|Number&#124;Object&#124;Function|yes|Site ID|
-|entryId|Number&#124;Object&#124;Function|yes|Entry ID|
-|commentId|Number&#124;Object&#124;Function|yes|Comment ID|
-|commentData|Object&#124;HTMLFormElement|yes|A comment data|
-|callback|Function|no| |
+|siteId | Number &#124; Object &#124; Function | yes | Site ID|
+|entryId | Number &#124; Object &#124; Function | yes | Entry ID|
+|commentId | Number &#124; Object &#124; Function | yes | Comment ID|
+|commentData | Object &#124; HTMLFormElement | yes | A comment data|
+|callback | Function | no| |
 
 
 

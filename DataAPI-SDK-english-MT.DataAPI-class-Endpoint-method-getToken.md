@@ -9,7 +9,7 @@ POST https://your-host/your-mt-api.cgi/v1/token
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
-|callback|Function|no| |
+|callback | Function | no| |
 
 
 

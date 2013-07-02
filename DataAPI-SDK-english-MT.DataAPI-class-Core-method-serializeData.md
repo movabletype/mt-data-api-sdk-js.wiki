@@ -6,7 +6,7 @@ Serialize data.
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
-|data|Object|yes|The data to serialize|
+|data | Object | yes | The data to serialize|
 
 
 

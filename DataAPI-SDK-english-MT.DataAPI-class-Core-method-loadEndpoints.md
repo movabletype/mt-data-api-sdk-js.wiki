@@ -6,9 +6,9 @@ Load endpoint from DataAPI dynamically.
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
-|params|Object|no| |
-|params.includeComponents|String|no|Comma separated component IDs to load|
-|params.excludeComponents|String|no|Comma separated component IDs to exclude|
+|params | Object | no| |
+|params.includeComponents | String | no | Comma separated component IDs to load|
+|params.excludeComponents | String | no | Comma separated component IDs to exclude|
 
 
 

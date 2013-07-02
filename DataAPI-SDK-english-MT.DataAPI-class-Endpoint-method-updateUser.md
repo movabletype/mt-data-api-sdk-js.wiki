@@ -9,9 +9,9 @@ PUT https://your-host/your-mt-api.cgi/v1/users/:user_id
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
-|userId|Number&#124;Object&#124;Function|yes|User ID|
-|userData|Object&#124;HTMLFormElement|yes|A user data|
-|callback|Function|no| |
+|userId | Number &#124; Object &#124; Function | yes | User ID|
+|userData | Object &#124; HTMLFormElement | yes | A user data|
+|callback | Function | no| |
 
 
 

@@ -1,10 +1,12 @@
-# Method paramaters
+# Overview about methods accessing API endpoint
+
+## Method paramaters
 
 The `:site_id` is called a method parameter for the `/:site_id/entries` endpoint.
 
 You can pass a method parameter by various format.
 
-## By the number
+### By the number
 
 ```javascript
 var siteId = 1;
@@ -13,7 +15,7 @@ api.listEntries(siteId, function(response) {
 });
 ```
 
-## By the object
+### By the object
 
 ```javascript
 var site = {
@@ -24,7 +26,7 @@ api.listEntries(site, function(response) {
 });
 ```
 
-## By the function
+### By the function
 
 ```javascript
 var siteId = function() { return 1 };
@@ -33,7 +35,7 @@ api.listEntries(siteId, function(response) {
 });
 ```
 
-## By the function through the object
+### By the function through the object
 
 ```javascript
 var site = {
@@ -44,11 +46,11 @@ api.listEntries(site, function(response) {
 });
 ```
 
-# Query parameters and request body
+## Query parameters and request body
 
 You can pass query parameters and request body by various format.
 
-## By the string
+### By the string
 
 ```javascript
 var query = 'search=QUERY';
@@ -57,7 +59,7 @@ api.listEntries(site, query, function(response) {
 });
 ```
 
-## By the object
+### By the object
 
 ```javascript
 var query = {
@@ -68,7 +70,7 @@ api.listEntries(site, query, function(response) {
 });
 ```
 
-## By the HTMLFormElement object
+### By the HTMLFormElement object
 
 ```html
 <form id="search-form">
@@ -82,7 +84,7 @@ api.listEntries(site, query, function(response) {
 </script>
 ```
 
-## By the FormData object
+### By the FormData object
 
 ```javascript
 // This code requires that your browser had implemented FormData.
@@ -93,11 +95,11 @@ api.listEntries(site, query, function(response) {
 });
 ```
 
-# Resource in request body
+## Resource in request body
 
 You can pass a resource to create or update by various format.
 
-## By the object
+### By the object
 
 ```javascript
 // The resource data does not require strictness.
@@ -123,7 +125,7 @@ api.getEntry(site, entryId, function(entry) {
 });
 ```
 
-## By the HTMLFormElement
+### By the HTMLFormElement
 
 ```html
 <form id="entry-form">
@@ -138,7 +140,7 @@ api.createEntry(site, data, function(response) {
 </script>
 ```
 
-# Send a file
+## Send a file
 
 You can pass a file by various format.
 
@@ -191,7 +193,7 @@ api.uploadAsset(siteId, data, function(response) {
 </script>
 ```
 
-## By the File object
+### By the File object
 
 ```javascript
 var data = {
@@ -202,7 +204,7 @@ api.uploadAsset(siteId, data, function(response) {
 });
 ```
 
-## By the HTMLInputElement
+### By the HTMLInputElement
 
 ```javascript
 var data = {
@@ -213,7 +215,7 @@ api.uploadAsset(siteId, data, function(response) {
 });
 ```
 
-## By the HTMLFormElement
+### By the HTMLFormElement
 
 ```html
 <form id="asset-form">
@@ -227,9 +229,9 @@ api.createEntry(site, data, function(response) {
 </script>
 ```
 
-# Response object
+## Response object
 
-## When succeeded
+### When succeeded
 
 ```javascript
 api.createEntry(site, data, function(response) {
@@ -237,7 +239,7 @@ api.createEntry(site, data, function(response) {
 });
 ```
 
-## When error
+### When error
 
 ```javascript
 api.createEntry(site, data, function(response) {

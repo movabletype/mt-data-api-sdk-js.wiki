@@ -1,4 +1,6 @@
-# Fetch public data
+# Basic usage
+
+## Fetch public data
 
 You can fetch public data (e.g. published entry), without authorization.
 
@@ -21,7 +23,7 @@ api.listEntries(siteId, function(response) {
 });
 ```
 
-# Fetch private data
+## Fetch private data
 
 You can fetch private data, with authorization.
 

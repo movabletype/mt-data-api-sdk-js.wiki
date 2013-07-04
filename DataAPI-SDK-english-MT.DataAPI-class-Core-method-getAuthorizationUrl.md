@@ -20,6 +20,6 @@ var api = new DataAPI({
   clientId: "your-client-id"
 });
 
-// Returns "https://your-host/your-mt-api.cgi/v1/authorization/?clientId=your-client-id&redirectUrl=https://your-host/your-app/"
+// "https://your-host/your-mt-api.cgi/v1/authorization/?clientId=your-client-id&redirectUrl=https://your-host/your-app/"
 var url = api.getAuthorizationUrl("https://your-host/your-app/"));
 ```

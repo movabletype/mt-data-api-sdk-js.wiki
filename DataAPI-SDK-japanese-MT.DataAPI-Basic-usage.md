@@ -39,7 +39,7 @@ api.getToken(function(response) {
     if (response.error.code === 401) {
       // まだ認証されていない場合
 
-      // 認証が成功した場合、現在の URL に戻ってきます
+      // 認証が成功した場合、現在の URL に戻ってくる
       location.href = api.getAuthorizationUrl(location.href);
     }
     else {
@@ -54,7 +54,7 @@ api.getToken(function(response) {
         return;
       }
   
-      // 未公開のブログ記事を閲覧する権限を持っていれば、記事一覧が取得されています
+      // 未公開のブログ記事を閲覧する権限を持っていれば、記事一覧が取得されてる
       for (var i = 0; i < response.items; i++) {
           var entry = response.items[i];
           // ブログ記事を表示

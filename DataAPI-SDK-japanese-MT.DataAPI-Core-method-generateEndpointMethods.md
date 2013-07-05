@@ -3,17 +3,17 @@
 Generate methods to access endpoint.
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|endpoints | Array.Object | yes | Endpoints to register|
-|endpoints.{i}|Object | yes||
+|endpoints | Array.Object |*| Endpoints to register|
+|endpoints.{i}|Object |*||
 
 
 
 
 
-## Example
+## 例
 ```javascript
 api.generateEndpointMethods([
   {

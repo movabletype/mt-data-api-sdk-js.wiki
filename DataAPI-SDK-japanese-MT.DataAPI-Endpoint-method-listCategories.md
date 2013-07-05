@@ -6,10 +6,10 @@ GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/categories
 ```
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|siteId | Number &#124; Object &#124; Function | yes | Site ID|
+|siteId | Number &#124; Object &#124; Function |*| Site ID|
 |params | Object | no | Options|
 |callback | Function | no| |
 
@@ -18,7 +18,7 @@ GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/categories
 ## Returns
 XMLHttpRequest: A XMLHttpRequest object
 
-## Example
+## 例
 ```javascript
 api.listCategories(siteId, function(response) {
   if (response.error) {

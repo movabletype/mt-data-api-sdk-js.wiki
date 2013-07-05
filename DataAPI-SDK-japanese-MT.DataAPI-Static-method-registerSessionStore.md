@@ -3,20 +3,20 @@
 Register session store.
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|key | String | yes | Format name|
-|spec | Object | yes | Format spec|
-|spec.save | String | yes||
-|spec.restore | String | yes||
-|spec.dispose | String | yes||
+|key | String |*| Format name|
+|spec | Object |*| Format spec|
+|spec.save | String |*||
+|spec.restore | String |*||
+|spec.dispose | String |*||
 
 
 
 
 
-## Example
+## 例
 ```javascript
 DataAPI.registerSessionStore("cookie", {
   save: function(name, data) {

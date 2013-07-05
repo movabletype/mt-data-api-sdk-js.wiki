@@ -3,8 +3,8 @@
 Load endpoint from DataAPI dynamically.
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
 |params | Object | no| |
 |params.includeComponents | String | no | Comma separated component IDs to load|
@@ -14,7 +14,7 @@ Load endpoint from DataAPI dynamically.
 
 
 
-## Example
+## 例
 Load endpoints only from specified module.
 
 ```javascript

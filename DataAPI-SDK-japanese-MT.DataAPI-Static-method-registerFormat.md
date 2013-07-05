@@ -3,21 +3,21 @@
 Register formats that serialize data.
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|key | String | yes | Format name|
-|spec | Object | yes | Format spec|
-|spec.fileExtension | String | yes | Extension|
-|spec.mimeType | String | yes | MIME type|
-|spec.serialize | String | yes||
-|spec.unserialize | String | yes||
+|key | String |*| Format name|
+|spec | Object |*| Format spec|
+|spec.fileExtension | String |*| Extension|
+|spec.mimeType | String |*| MIME type|
+|spec.serialize | String |*||
+|spec.unserialize | String |*||
 
 
 
 
 
-## Example
+## 例
 ```javascript
 DataAPI.registerFormat("json", {
   fileExtension: 'json',

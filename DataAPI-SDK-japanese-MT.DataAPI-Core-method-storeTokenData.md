@@ -3,20 +3,20 @@
 Store token data via current session store.
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|tokenData | Object | yes | The token data|
-|tokenData.accessToken | String | yes | access token|
-|tokenData.expiresIn | String | yes | The number of seconds
+|tokenData | Object |*| The token data|
+|tokenData.accessToken | String |*| access token|
+|tokenData.expiresIn | String |*| The number of seconds
     until access token becomes invalid|
-|tokenData.sessionId | String | yes|[optional] session ID|
+|tokenData.sessionId | String |*|[optional] session ID|
 
 
 
 
 
-## Example
+## 例
 ```javascript
 api.authenticate(credential, function(response) {
   if (! response.error) {

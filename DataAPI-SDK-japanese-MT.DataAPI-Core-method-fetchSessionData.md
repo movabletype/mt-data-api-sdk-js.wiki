@@ -3,10 +3,10 @@
 Fetch session data.
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|name | String | yes | The name of session|
+|name | String |*| The name of session|
 
 
 

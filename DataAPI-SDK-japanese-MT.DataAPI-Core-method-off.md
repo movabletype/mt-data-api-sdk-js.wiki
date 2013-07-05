@@ -3,17 +3,17 @@
 Deregister callback from instance.
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|key | String | yes | Event name|
-|callback | Function | yes | Callback function|
+|key | String |*| Event name|
+|callback | Function |*| Callback function|
 
 
 
 
 
-## Example
+## 例
 ```javascript
 api.off(eventName, callback);
 ```

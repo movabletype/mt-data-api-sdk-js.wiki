@@ -6,8 +6,8 @@ GET https://your-host/your-mt-api.cgi/v1/endpoints
 ```
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
 |params | Object | no| |
 |params.includeComponents | String | no | Comma separated component IDs to retrieve|
@@ -19,7 +19,7 @@ GET https://your-host/your-mt-api.cgi/v1/endpoints
 ## Returns
 XMLHttpRequest: A XMLHttpRequest object
 
-## Example
+## 例
 Retrieve all endpoints.
 
 ```javascript

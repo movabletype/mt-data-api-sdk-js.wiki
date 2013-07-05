@@ -3,10 +3,10 @@
 Serialize data.
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|data | Object | yes | The data to serialize|
+|data | Object |*| The data to serialize|
 
 
 

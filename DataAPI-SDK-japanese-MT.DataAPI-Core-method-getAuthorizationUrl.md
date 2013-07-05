@@ -3,17 +3,17 @@
 Get authorization URL.
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|redirectUrl | String | yes | The user is redirected to this URL with "#_login" if authorization succeeded.|
+|redirectUrl | String |*| The user is redirected to this URL with "#_login" if authorization succeeded.|
 
 
 
 ## Returns
 String: Authorization URL
 
-## Example
+## 例
 ```javascript
 var api = new DataAPI({
   baseUrl:  "https://your-host/your-mt-api.cgi",

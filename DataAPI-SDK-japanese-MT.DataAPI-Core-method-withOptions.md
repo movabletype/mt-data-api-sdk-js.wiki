@@ -3,18 +3,18 @@
 Execute function with specified options.
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|option | Option | yes | Option to overwrite|
-|func | Function | yes | Function to execute|
+|option | Option |*| Option to overwrite|
+|func | Function |*| Function to execute|
 
 
 
 ## Returns
 : Return value of specified func
 
-## Example
+## 例
 ```javascript
 // The DataAPI object is created with {async: true}
 api.withOptions({async: false}, function() {

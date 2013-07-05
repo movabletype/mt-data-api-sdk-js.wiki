@@ -3,13 +3,13 @@
 Send request to specified URL with params via XMLHttpRequest.
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|xhr | XMLHttpRequest | yes | XMLHttpRequest object to send request|
-|method | String | yes | Request method|
-|url | String | yes | Request URL|
-|params | String &#124; FormData | yes | Parameters to send with request|
+|xhr | XMLHttpRequest |*| XMLHttpRequest object to send request|
+|method | String |*| Request method|
+|url | String |*| Request URL|
+|params | String &#124; FormData |*| パラメータ to send with request|
 
 
 

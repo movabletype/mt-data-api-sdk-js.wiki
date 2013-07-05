@@ -3,10 +3,10 @@
 Unserialize data.
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|data | String | yes | The data to unserialize|
+|data | String |*| The data to unserialize|
 
 
 

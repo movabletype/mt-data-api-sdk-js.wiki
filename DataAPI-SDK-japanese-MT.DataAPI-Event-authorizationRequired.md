@@ -7,7 +7,7 @@
 |response.code|Number|The HTTP response code|
 |response.message|String|The error message|
 
-## Example
+## 例
 ```javascript
 api.on("authorizationRequired", function(response) {
   // You will return to current URL after authorization succeeded.

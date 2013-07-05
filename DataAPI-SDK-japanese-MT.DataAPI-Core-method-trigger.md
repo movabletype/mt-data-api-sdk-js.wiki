@@ -4,16 +4,16 @@ Trigger event.
 First, run global level callbacks. Then, run instance level callbacks.
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|key | String | yes | Event name|
+|key | String |*| Event name|
 
 
 
 
 
-## Example
+## 例
 ```javascript
 api.trigger(eventName);
 ```

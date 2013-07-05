@@ -6,12 +6,12 @@ POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id/comme
 ```
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|siteId | Number &#124; Object &#124; Function | yes | Site ID|
-|entryId | Number &#124; Object &#124; Function | yes | Entry ID|
-|commentData | Object &#124; HTMLFormElement | yes | A comment data|
+|siteId | Number &#124; Object &#124; Function |*| Site ID|
+|entryId | Number &#124; Object &#124; Function |*| Entry ID|
+|commentData | Object &#124; HTMLFormElement |*| A comment data|
 |callback | Function | no| |
 
 
@@ -19,7 +19,7 @@ POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id/comme
 ## Returns
 XMLHttpRequest: A XMLHttpRequest object
 
-## Example
+## 例
 ```javascript
 api.createComment(siteId, entryId, commentData, function(response) {
   if (response.error) {

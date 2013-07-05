@@ -6,11 +6,11 @@ POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries
 ```
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|siteId | Number &#124; Object &#124; Function | yes | Site ID|
-|entryData | Object &#124; HTMLFormElement | yes | A entry data|
+|siteId | Number &#124; Object &#124; Function |*| Site ID|
+|entryData | Object &#124; HTMLFormElement |*| A entry data|
 |callback | Function | no| |
 
 
@@ -18,7 +18,7 @@ POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries
 ## Returns
 XMLHttpRequest: A XMLHttpRequest object
 
-## Example
+## 例
 ```javascript
 api.createEntry(siteId, entryData, function(response) {
   if (response.error) {

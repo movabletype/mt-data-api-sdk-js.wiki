@@ -6,10 +6,10 @@ POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/assets/upload
 ```
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|siteId | Number &#124; Object &#124; Function | yes | Site ID|
+|siteId | Number &#124; Object &#124; Function |*| Site ID|
 |callback | Function | no| |
 
 
@@ -18,7 +18,7 @@ POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/assets/upload
 XMLHttpRequest: Return a XMLHttpRequest object if request is sent
   via XMLHttpRequest. Return null if request is sent via IFRAME.
 
-## Example
+## 例
 ```javascript
 var data = {
   file: getElementById("file-input").files[0], // File object

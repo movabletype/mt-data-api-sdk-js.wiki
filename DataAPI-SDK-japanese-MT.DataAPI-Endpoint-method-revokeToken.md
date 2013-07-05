@@ -6,8 +6,8 @@ DELETE https://your-host/your-mt-api.cgi/v1/token
 ```
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
 |callback | Function | no| |
 
@@ -16,7 +16,7 @@ DELETE https://your-host/your-mt-api.cgi/v1/token
 ## Returns
 XMLHttpRequest: A XMLHttpRequest object
 
-## Example
+## 例
 ```javascript
 api.revokeToken(function(response) {
   if (response.error) {

@@ -6,11 +6,11 @@ PUT https://your-host/your-mt-api.cgi/v1/users/:user_id
 ```
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|userId | Number &#124; Object &#124; Function | yes | User ID|
-|userData | Object &#124; HTMLFormElement | yes | A user data|
+|userId | Number &#124; Object &#124; Function |*| User ID|
+|userData | Object &#124; HTMLFormElement |*| A user data|
 |callback | Function | no| |
 
 
@@ -18,7 +18,7 @@ PUT https://your-host/your-mt-api.cgi/v1/users/:user_id
 ## Returns
 XMLHttpRequest: A XMLHttpRequest object
 
-## Example
+## 例
 ```javascript
 api.updateUser(userId, userData, function(response) {
   if (response.error) {

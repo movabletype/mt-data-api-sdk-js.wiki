@@ -3,10 +3,10 @@
 Get format by MIME Type.
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|mimeType | String | yes | MIME Type|
+|mimeType | String |*| MIME Type|
 
 
 

@@ -6,8 +6,8 @@ GET https://your-host/your-mt-api.cgi/v1/publish/entries
 ```
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
 |callback | Function | no| |
 
@@ -16,7 +16,7 @@ GET https://your-host/your-mt-api.cgi/v1/publish/entries
 ## Returns
 XMLHttpRequest: A XMLHttpRequest object
 
-## Example
+## 例
 ```javascript
 api.publishEntries({ids: "1,2,3"}, function(response) {
   if (response.error) {

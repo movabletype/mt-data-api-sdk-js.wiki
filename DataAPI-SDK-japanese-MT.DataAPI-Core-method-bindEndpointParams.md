@@ -3,19 +3,19 @@
 Bind parameters to route spec.
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|route | String | yes | Specification of route|
-|params | Object | yes | parameters|
-|params.{key}|Number &#124; Object &#124; Function | yes | Value to bind|
+|route | String |*| Specification of route|
+|params | Object |*| parameters|
+|params.{key}|Number &#124; Object &#124; Function |*| Value to bind|
 
 
 
 ## Returns
 String: Endpoint to witch parameters was bound
 
-## Example
+## 例
 ```javascript
 var route = "/sites/:site_id/entries/:entry_id/comments/:comment_id";
 api.bindEndpointParams(route, {

@@ -3,11 +3,11 @@
 Execute function with specified options.
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|method | String | yes | Request method|
-|endpoint | String | yes | Endpoint to request|
+|method | String |*| Request method|
+|endpoint | String |*| Endpoint to request|
 |queryParameter | String &#124; Object | no| |
 |requestData | String &#124; Object &#124; HTMLFormElement &#124; FormData | no| |
 |requestData.{the-key-requires-json-text}|String &#124; Object &#124; HTMLFormElement | no | Can specify json-text value by string or object or HTMLFormElement. Serialize automatically if object or HTMLFormElement is passed.|
@@ -21,7 +21,7 @@ XMLHttpRequest | null: Return XMLHttpRequest if request is sent
   via XMLHttpRequest. Return null if request is not sent
   via XMLHttpRequest (e.g. sent via iframe).
 
-## Example
+## 例
 ```javascript
 var verb  = 'GET',
     route = '/sites/1/entries',

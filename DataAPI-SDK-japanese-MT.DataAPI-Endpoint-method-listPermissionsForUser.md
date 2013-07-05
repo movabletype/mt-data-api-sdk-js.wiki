@@ -6,10 +6,10 @@ GET https://your-host/your-mt-api.cgi/v1/users/:user_id/permissions
 ```
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|userId | Number &#124; Object &#124; Function | yes | User ID|
+|userId | Number &#124; Object &#124; Function |*| User ID|
 |params | Object | no | Options|
 |callback | Function | no| |
 
@@ -18,7 +18,7 @@ GET https://your-host/your-mt-api.cgi/v1/users/:user_id/permissions
 ## Returns
 XMLHttpRequest: A XMLHttpRequest object
 
-## Example
+## 例
 ```javascript
 api.listPermissionsForUser(userId, function(response) {
   if (response.error) {

@@ -6,10 +6,10 @@ GET https://your-host/your-mt-api.cgi/v1/sites/:blog_id
 ```
  
 
-## Parameters
-| Name | Type | Required | Description |
+## パラメータ
+| パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|blogId | Number &#124; Object &#124; Function | yes | Blog ID|
+|blogId | Number &#124; Object &#124; Function |*| Blog ID|
 |params | Object | no | Options|
 |callback | Function | no| |
 
@@ -18,7 +18,7 @@ GET https://your-host/your-mt-api.cgi/v1/sites/:blog_id
 ## Returns
 XMLHttpRequest: A XMLHttpRequest object
 
-## Example
+## 例
 ```javascript
 api.getBlog(blogId, function(response) {
   if (response.error) {

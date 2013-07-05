@@ -1,4 +1,4 @@
-MT.DataAPIはMovable Type DataAPIにアクセスするための機能を提供するクラスです。
+MT.DataAPIはMovable Type DataAPIにアクセスするためのオブジェクトです。
 
 * [[基本的な使い方|DataAPI SDK japanese MT.DataAPI Basic usage]]
 * [[コンストラクタ|DataAPI SDK japanese MT.DataAPI Constructor]]

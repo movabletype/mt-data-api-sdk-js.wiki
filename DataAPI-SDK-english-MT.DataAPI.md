@@ -1,4 +1,4 @@
-The MT.DataAPI is a client for accessing to the Movable Type DataAPI.
+The MT.DataAPI is a client object for accessing to the Movable Type DataAPI.
 
 * [[Basic usage|DataAPI SDK english MT.DataAPI Basic usage]]
 * [[Constructor|DataAPI SDK english MT.DataAPI Constructor]]

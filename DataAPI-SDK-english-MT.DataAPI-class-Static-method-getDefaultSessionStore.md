@@ -1,6 +1,6 @@
 # getDefaultSessionStore
 
-Get default session store of this class.
+Get default session store.
  
 
 

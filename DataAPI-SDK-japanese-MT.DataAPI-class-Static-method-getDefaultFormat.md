@@ -1,6 +1,6 @@
 # getDefaultFormat
 
-Get default format of this class.
+Get default format.
  
 
 

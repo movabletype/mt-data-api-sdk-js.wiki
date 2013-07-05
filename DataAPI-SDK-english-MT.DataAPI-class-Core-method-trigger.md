@@ -1,7 +1,7 @@
 # trigger
 
 Trigger event.
-First, run class level callbacks. Then, run instance level callbacks.
+First, run global level callbacks. Then, run instance level callbacks.
  
 
 ## Parameters

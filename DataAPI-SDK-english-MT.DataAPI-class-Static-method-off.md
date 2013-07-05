@@ -1,6 +1,6 @@
 # off
 
-Deregister callback from class.
+Deregister global level callback.
  
 
 ## Parameters

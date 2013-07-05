@@ -1,6 +1,7 @@
 # on
 
-Register callback to class.
+Register global level callback.
+The callback registered with this method is called by all the instances of DataAPI.
  
 
 ## Parameters

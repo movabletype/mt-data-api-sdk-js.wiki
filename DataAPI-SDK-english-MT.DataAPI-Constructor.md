@@ -6,13 +6,13 @@
 |options|Object|yes|Options.|
 |options.clientId|String|yes|Client ID<br />This value allows alphanumeric, (&#x5F;)underscore, (-)dash.|
 |options.baseUrl|String|yes|The absolute CGI URL of the DataAPI.<br />(e.g. http://example.com/mt/mt-data-api.cgi)|
-|options.format|String|yes|The format to serialize.|
-|options.sessionStore|String|yes|The session store.<br />In browser, the cookie is used by default.|
-|options.sessionDomain|String|yes|The session domain.<br />When using the cookie, this value is used as cookie domain.|
-|options.sessionPath|String|yes|The session path.<br />When using the cookie, this value is used as cookie path.|
-|options.async|String|yes|If true, use asynchronous XMLHttpRequest.<br />The default value is the true.|
-|options.cache|String|yes|If false, add an additional parameter to request to avoid cache.<br />The default value is the false.|
-|options.disableFormData|String|yes|If true, use FormData when available that.<br />The default value is the false.|
+|options.format|String||The format to serialize.|
+|options.sessionStore|String||The session store.<br />In browser, the cookie is used by default.|
+|options.sessionDomain|String||The session domain.<br />When using the cookie, this value is used as cookie domain.|
+|options.sessionPath|String||The session path.<br />When using the cookie, this value is used as cookie path.|
+|options.async|String||If true, use asynchronous XMLHttpRequest.<br />The default value is the true.|
+|options.cache|String||If false, add an additional parameter to request to avoid cache.<br />The default value is the false.|
+|options.disableFormData|String||If false, use FormData when available that.<br />The default value is the false.|
 
 ## Example
 

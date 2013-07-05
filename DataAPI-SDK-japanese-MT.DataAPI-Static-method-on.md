@@ -1,14 +1,13 @@
 # on
 
-Register global level callback.
-The callback registered with this method is called by all the instances of DataAPI.
+全てのインスタンスで実行されるグローバルなコールバックを登録します
  
 
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|key | String |&#42;| Event name|
-|callback | Function |&#42;| Callback function|
+|key | String |&#42;| イベント名 |
+|callback | Function |&#42;| コールバック |
 
 
 

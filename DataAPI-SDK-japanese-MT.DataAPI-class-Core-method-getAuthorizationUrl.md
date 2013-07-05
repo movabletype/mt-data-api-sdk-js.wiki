@@ -13,4 +13,13 @@ Get authorization URL.
 ## Returns
 String: Authorization URL
 
+## Example
+```javascript
+var api = new DataAPI({
+  baseUrl:  "https://your-host/your-mt-api.cgi",
+  clientId: "your-client-id"
+});
 
+// "https://your-host/your-mt-api.cgi/v1/authorization/?clientId=your-client-id&redirectUrl=https://your-host/your-app/"
+var url = api.getAuthorizationUrl("https://your-host/your-app/"));
+```

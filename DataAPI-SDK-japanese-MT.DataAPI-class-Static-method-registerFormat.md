@@ -17,4 +17,16 @@ Register formats that serialize data.
 
 
 
-
+## Example
+```javascript
+DataAPI.registerFormat("json", {
+  fileExtension: 'json',
+  mimeType: 'application/json',
+  serialize: function() {
+      return JSON.stringify.apply(JSON, arguments);
+  },
+  unserialize: function() {
+      return JSON.parse.apply(JSON, arguments);
+  }
+});
+```

@@ -1,8 +1,8 @@
 # 基本的な使い方
 
-## Fetch public data
+## 公開されているデータを取得する
 
-You can fetch public data (e.g. published entry), without authorization.
+ステータスが「公開」にされているブログ記事などのデータは、以下のように簡単に取得することができます。
 
 ```javascript
 var api = new DataAPI({
@@ -12,20 +12,20 @@ var api = new DataAPI({
 
 api.listEntries(siteId, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
   for (var i = 0; i < response.items; i++) {
       var entry = response.items[i];
-      // Render an entry
+      // ブログ記事を表示
   }
 });
 ```
 
-## Fetch private data
+## 公開されていないデータを取得する
 
-You can fetch private data, with authorization.
+ステータスが「未公開(原稿)」にされているブログ記事などの公開されていないデータは、取得する際に DataAPI の認証画面でユーザー名とパスワードによる認証を得る必要があります。
 
 ```javascript
 var api = new DataAPI({
@@ -33,27 +33,33 @@ var api = new DataAPI({
   clientId: "your-client-id"
 });
 
-api.on("authorizationRequired", function(response) {
-  // You will return to current URL after authorization succeeded.
-  location.href = api.getAuthorizationUrl(location.href);
-});
-
-// This request requires authorization.
-// If not authorized yet, a DataAPI object triggers the "authorizationRequired" event.
-api.getUser('me', function(response) {
-    // Render user data
-});
-
-api.listEntries(siteId, {status: 'Draft'}, function(response) {
+// 認証を試みる
+api.getToken(function(response) {
   if (response.error) {
-    // Handle error
-    return;
-  }
+    if (response.error.code === 401) {
+      // まだ認証されていない場合
 
-  // Fetched a list of drafts if you have a permission reading these.
-  for (var i = 0; i < response.items; i++) {
-      var entry = response.items[i];
-      // Render an entry
+      // 認証が成功した場合、現在の URL に戻ってきます
+      location.href = api.getAuthorizationUrl(location.href);
+    }
+    else {
+      // エラー処理
+    }
+  }
+  else {
+    // 認証済みの場合
+    api.listEntries(siteId, {status: 'Draft'}, function(response) {
+      if (response.error) {
+        // エラー処理
+        return;
+      }
+  
+      // 未公開のブログ記事を閲覧する権限を持っていれば、記事一覧が取得されています
+      for (var i = 0; i < response.items; i++) {
+          var entry = response.items[i];
+          // ブログ記事を表示
+      }
+    });
   }
 });
 ```

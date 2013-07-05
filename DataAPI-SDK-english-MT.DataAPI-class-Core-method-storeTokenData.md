@@ -16,4 +16,11 @@ Store token data via current session store.
 
 
 
-
+## Example
+```javascript
+api.authenticate(credential, function(response) {
+  if (! response.error) {
+    api.storeTokenData(response);
+  }
+});
+```

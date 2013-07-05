@@ -13,4 +13,7 @@ First, run class level callbacks. Then, run instance level callbacks.
 
 
 
-
+## Example
+```javascript
+api.trigger(eventName);
+```

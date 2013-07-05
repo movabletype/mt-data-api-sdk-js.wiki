@@ -6,8 +6,8 @@ Execute function with specified options.
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|option | Option |*| Option to overwrite|
-|func | Function |*| Function to execute|
+|option | Option |&#42;| Option to overwrite|
+|func | Function |&#42;| Function to execute|
 
 
 

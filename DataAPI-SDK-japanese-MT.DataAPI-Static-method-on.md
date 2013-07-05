@@ -7,8 +7,8 @@ The callback registered with this method is called by all the instances of DataA
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|key | String |*| Event name|
-|callback | Function |*| Callback function|
+|key | String |&#42;| Event name|
+|callback | Function |&#42;| Callback function|
 
 
 

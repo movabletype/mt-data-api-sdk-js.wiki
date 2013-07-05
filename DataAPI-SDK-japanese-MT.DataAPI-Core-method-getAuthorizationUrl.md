@@ -6,7 +6,7 @@ Get authorization URL.
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|redirectUrl | String |*| The user is redirected to this URL with "#_login" if authorization succeeded.|
+|redirectUrl | String |&#42;| The user is redirected to this URL with "#_login" if authorization succeeded.|
 
 
 

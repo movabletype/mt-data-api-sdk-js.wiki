@@ -7,7 +7,7 @@ First, run global level callbacks. Then, run instance level callbacks.
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|key | String |*| Event name|
+|key | String |&#42;| Event name|
 
 
 

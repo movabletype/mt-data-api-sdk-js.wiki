@@ -9,7 +9,7 @@ GET https://your-host/your-mt-api.cgi/v1/sites/:blog_id
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|blogId | Number &#124; Object &#124; Function |*| Blog ID|
+|blogId | Number &#124; Object &#124; Function |&#42;| Blog ID|
 |params | Object | no | Options|
 |callback | Function | no| |
 

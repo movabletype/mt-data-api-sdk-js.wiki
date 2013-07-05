@@ -6,11 +6,11 @@ Register session store.
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|key | String |*| Format name|
-|spec | Object |*| Format spec|
-|spec.save | String |*||
-|spec.restore | String |*||
-|spec.dispose | String |*||
+|key | String |&#42;| Format name|
+|spec | Object |&#42;| Format spec|
+|spec.save | String |&#42;||
+|spec.restore | String |&#42;||
+|spec.dispose | String |&#42;||
 
 
 

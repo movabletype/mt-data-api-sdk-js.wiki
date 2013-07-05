@@ -6,9 +6,9 @@ Bind parameters to route spec.
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|route | String |*| Specification of route|
-|params | Object |*| parameters|
-|params.{key}|Number &#124; Object &#124; Function |*| Value to bind|
+|route | String |&#42;| Specification of route|
+|params | Object |&#42;| parameters|
+|params.{key}|Number &#124; Object &#124; Function |&#42;| Value to bind|
 
 
 

@@ -6,7 +6,7 @@ Get format by MIME Type.
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|mimeType | String |*| MIME Type|
+|mimeType | String |&#42;| MIME Type|
 
 
 

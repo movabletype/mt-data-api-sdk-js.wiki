@@ -6,8 +6,8 @@ Execute function with specified options.
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|method | String |*| Request method|
-|endpoint | String |*| Endpoint to request|
+|method | String |&#42;| Request method|
+|endpoint | String |&#42;| Endpoint to request|
 |queryParameter | String &#124; Object | no| |
 |requestData | String &#124; Object &#124; HTMLFormElement &#124; FormData | no| |
 |requestData.{the-key-requires-json-text}|String &#124; Object &#124; HTMLFormElement | no | Can specify json-text value by string or object or HTMLFormElement. Serialize automatically if object or HTMLFormElement is passed.|

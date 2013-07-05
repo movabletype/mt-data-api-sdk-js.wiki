@@ -6,12 +6,12 @@ Register formats that serialize data.
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|key | String |*| Format name|
-|spec | Object |*| Format spec|
-|spec.fileExtension | String |*| Extension|
-|spec.mimeType | String |*| MIME type|
-|spec.serialize | String |*||
-|spec.unserialize | String |*||
+|key | String |&#42;| Format name|
+|spec | Object |&#42;| Format spec|
+|spec.fileExtension | String |&#42;| Extension|
+|spec.mimeType | String |&#42;| MIME type|
+|spec.serialize | String |&#42;||
+|spec.unserialize | String |&#42;||
 
 
 

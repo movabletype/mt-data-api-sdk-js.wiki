@@ -6,8 +6,8 @@ Deregister global level callback.
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|key | String |*| Event name|
-|callback | Function |*| Callback function|
+|key | String |&#42;| Event name|
+|callback | Function |&#42;| Callback function|
 
 
 

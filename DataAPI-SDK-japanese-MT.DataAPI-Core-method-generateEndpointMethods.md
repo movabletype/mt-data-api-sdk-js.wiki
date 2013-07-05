@@ -6,8 +6,8 @@ Generate methods to access endpoint.
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|endpoints | Array.Object |*| Endpoints to register|
-|endpoints.{i}|Object |*||
+|endpoints | Array.Object |&#42;| Endpoints to register|
+|endpoints.{i}|Object |&#42;||
 
 
 

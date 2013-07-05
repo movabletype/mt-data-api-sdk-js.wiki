@@ -12,7 +12,7 @@
 |options.sessionPath|String|yes|The session path.<br />When using the cookie, this value is used as cookie path.|
 |options.async|String|yes|If true, use asynchronous XMLHttpRequest.<br />The default value is the true.|
 |options.cache|String|yes|If false, add an additional parameter to request to avoid cache.<br />The default value is the false.|
-|options.disableFormData|String|yes|If true, use FormData class when available that.<br />The default value is the false.|
+|options.disableFormData|String|yes|If true, use FormData when available that.<br />The default value is the false.|
 
 ## Example
 

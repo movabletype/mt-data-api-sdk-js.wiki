@@ -24,4 +24,4 @@ DataAPI.on(eventName, callback);
 
 ## See also
 
-[[Events|DataAPI SDK japanese MT.DataAPI class#wiki-Events]]
+[[Events|DataAPI SDK japanese MT.DataAPI#wiki-Events]]

@@ -1,6 +1,6 @@
 # off
 
-Deregister global level callback.
+Deregister callback from instance.
  
 
 ## Parameters
@@ -15,9 +15,9 @@ Deregister global level callback.
 
 ## Example
 ```javascript
-DataAPI.off(eventName, callback);
+api.off(eventName, callback);
 ```
 
 ## See also
 
-[[Events|DataAPI SDK english MT.DataAPI class#wiki-Events]]
+[[Events|DataAPI SDK english MT.DataAPI#wiki-Events]]

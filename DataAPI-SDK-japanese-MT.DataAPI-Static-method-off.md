@@ -1,6 +1,6 @@
-# on
+# off
 
-Register callback to instance.
+Deregister global level callback.
  
 
 ## Parameters
@@ -15,12 +15,9 @@ Register callback to instance.
 
 ## Example
 ```javascript
-var callback = function() {
-  // Do stuff
-};
-api.on(eventName, callback);
+DataAPI.off(eventName, callback);
 ```
 
 ## See also
 
-[[Events|DataAPI SDK english MT.DataAPI class#wiki-Events]]
+[[Events|DataAPI SDK japanese MT.DataAPI#wiki-Events]]

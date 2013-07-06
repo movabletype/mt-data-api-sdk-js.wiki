@@ -1,6 +1,6 @@
 # Notice
 This method is deprecated when useing web browser.
-When useing web browser, The recommended way is redirecting to URL acquired by the [[getAuthorizationUrl|DataAPI SDK english MT.DataAPI Core method getAuthorizationUrl]] method.
+When useing web browser, the recommended authentication steps is redirecting to URL acquired by the getAuthorizationUrl method.
 
 # authenticate
 

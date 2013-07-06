@@ -1,6 +1,6 @@
 # getUser
 
-Retrieve an user.
+ユーザー情報を取得します
 ```text
 GET https://your-host/your-mt-api.cgi/v1/users/:user_id
 ```
@@ -9,8 +9,8 @@ GET https://your-host/your-mt-api.cgi/v1/users/:user_id
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|userId | Number &#124; Object &#124; Function |&#42;| User ID|
-|params | Object | no | Options|
+|userId | Number &#124; Object &#124; Function |&#42;| ユーザーID |
+|params | Object | no | オプション |
 |callback | Function | no| |
 
 

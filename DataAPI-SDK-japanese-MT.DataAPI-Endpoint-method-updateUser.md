@@ -1,6 +1,6 @@
 # updateUser
 
-Update an user.
+ユーザー情報を更新します
 ```text
 PUT https://your-host/your-mt-api.cgi/v1/users/:user_id
 ```
@@ -9,8 +9,8 @@ PUT https://your-host/your-mt-api.cgi/v1/users/:user_id
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|userId | Number &#124; Object &#124; Function |&#42;| User ID|
-|userData | Object &#124; HTMLFormElement |&#42;| A user data|
+|userId | Number &#124; Object &#124; Function |&#42;| ユーザーID |
+|userData | Object &#124; HTMLFormElement |&#42;| 更新するユーザーデータ |
 |callback | Function | no| |
 
 

@@ -1,6 +1,6 @@
 # revokeAuthentication
 
-Invalidate current session. This is like logout.
+セッションを破棄します。このメソッドはいわゆる「ログアウト」に相当する処理を行います。
 ```text
 DELETE https://your-host/your-mt-api.cgi/v1/authentication
 ```

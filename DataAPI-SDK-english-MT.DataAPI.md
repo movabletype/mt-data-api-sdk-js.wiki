@@ -15,10 +15,10 @@ The MT.DataAPI is a client object for accessing to the Movable Type DataAPI.
     * Accessing API endpoint<br />
       [[Overview|DataAPI SDK english MT.DataAPI Endpoint methods overview]]
         * Authentication<br />
-          [[authenticate|DataAPI SDK english MT.DataAPI Endpoint method authenticate]] |
           [[getToken|DataAPI SDK english MT.DataAPI Endpoint method getToken]] |
-          [[revokeAuthentication|DataAPI SDK english MT.DataAPI Endpoint method revokeAuthentication]] |
           [[revokeToken|DataAPI SDK english MT.DataAPI Endpoint method revokeToken]]
+          [[revokeAuthentication|DataAPI SDK english MT.DataAPI Endpoint method revokeAuthentication]] |
+          [[authenticate|DataAPI SDK english MT.DataAPI Endpoint method authenticate]] |
         * User<br />
           [[getUser|DataAPI SDK english MT.DataAPI Endpoint method getUser]] |
           [[updateUser|DataAPI SDK english MT.DataAPI Endpoint method updateUser]]

@@ -1,6 +1,6 @@
 # getToken
 
-Get a new access token related to current session.
+現在の(既に認証済みの)セッションからアクセストークンを取得します
 ```text
 POST https://your-host/your-mt-api.cgi/v1/token
 ```

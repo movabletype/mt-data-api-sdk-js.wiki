@@ -15,10 +15,10 @@ MT.DataAPIはMovable Type DataAPIにアクセスするためのオブジェク�
     * エンドポイントにアクセスするメソッド<br />
       [[概要|DataAPI SDK japanese MT.DataAPI Endpoint methods overview]]
         * 認証<br />
-          [[authenticate|DataAPI SDK japanese MT.DataAPI Endpoint method authenticate]] |
           [[getToken|DataAPI SDK japanese MT.DataAPI Endpoint method getToken]] |
-          [[revokeAuthentication|DataAPI SDK japanese MT.DataAPI Endpoint method revokeAuthentication]] |
           [[revokeToken|DataAPI SDK japanese MT.DataAPI Endpoint method revokeToken]]
+          [[revokeAuthentication|DataAPI SDK japanese MT.DataAPI Endpoint method revokeAuthentication]] |
+          [[authenticate|DataAPI SDK japanese MT.DataAPI Endpoint method authenticate]] |
         * ユーザー<br />
           [[getUser|DataAPI SDK japanese MT.DataAPI Endpoint method getUser]] |
           [[updateUser|DataAPI SDK japanese MT.DataAPI Endpoint method updateUser]]

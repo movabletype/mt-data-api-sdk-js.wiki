@@ -15,7 +15,7 @@ GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/stats/path/pageviews
 
 
 ## 戻り値
-XMLHttpRequest: A XMLHttpRequest object
+XMLHttpRequest: XMLHttpRequestオブジェクト
 
 ## 例
 ```javascript

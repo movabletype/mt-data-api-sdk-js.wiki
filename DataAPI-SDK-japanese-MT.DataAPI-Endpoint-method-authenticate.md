@@ -1,10 +1,13 @@
+# 注意
+Webブラウザで認証を行う場合には、このメソッドを利用することは推奨されていません。
+[[getAuthorizationUrl|DataAPI SDK japanese MT.DataAPI Core method getAuthorizationUrl]]メソッドで取得したURLにリダイレクトして認証を行う方法が推奨されています。
+
 # authenticate
 
-Create a new session and access token. This is like login.
+新しいセッションを確立し、アクセストークンを取得します。このメソッドはいわゆる「ログイン」に相当する処理を行います。
 ```text
 POST https://your-host/your-mt-api.cgi/v1/authentication
 ```
- 
 
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
@@ -14,7 +17,7 @@ POST https://your-host/your-mt-api.cgi/v1/authentication
 
 
 ## 戻り値
-XMLHttpRequest: A XMLHttpRequest object
+XMLHttpRequest: XMLHttpRequestオブジェクト
 
 ## 例
 ```javascript

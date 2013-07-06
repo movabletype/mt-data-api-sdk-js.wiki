@@ -16,7 +16,7 @@ DELETE https://your-host/your-mt-api.cgi/v1/sites/:site_id/trackbacks/:ping_id
 
 
 ## 戻り値
-XMLHttpRequest: A XMLHttpRequest object
+XMLHttpRequest: XMLHttpRequestオブジェクト
 
 ## 例
 ```javascript

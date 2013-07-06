@@ -1,3 +1,7 @@
+# Notice
+This method is deprecated when useing web browser.
+When useing web browser, The recommended way is redirecting to URL acquired by the [[getAuthorizationUrl|DataAPI SDK english MT.DataAPI Core method getAuthorizationUrl]] method.
+
 # authenticate
 
 Create a new session and access token. This is like login.

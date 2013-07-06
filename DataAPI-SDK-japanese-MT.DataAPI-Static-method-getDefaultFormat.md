@@ -1,10 +1,6 @@
 # getDefaultFormat
 
-Get default format.
+デフォルトのフォーマットを取得します
  
-
-
 ## Returns
 Object: Format
-
-

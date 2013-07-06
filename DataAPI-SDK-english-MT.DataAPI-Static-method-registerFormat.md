@@ -7,11 +7,11 @@ Register formats that serialize data.
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
 |key | String | yes | Format name|
-|spec | Object | yes | Format spec|
+|spec | Object | yes | |
 |spec.fileExtension | String | yes | Extension|
 |spec.mimeType | String | yes | MIME type|
-|spec.serialize | String | yes||
-|spec.unserialize | String | yes||
+|spec.serialize | String | yes| Serializing method |
+|spec.unserialize | String | yes| Unserializing method |
 
 
 

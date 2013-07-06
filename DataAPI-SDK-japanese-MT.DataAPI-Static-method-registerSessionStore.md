@@ -1,18 +1,16 @@
 # registerSessionStore
 
-Register session store.
+セッションを保存する方法を登録します
  
 
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|key | String |&#42;| Format name|
-|spec | Object |&#42;| Format spec|
-|spec.save | String |&#42;||
-|spec.restore | String |&#42;||
-|spec.dispose | String |&#42;||
-
-
+|key | String |&#42;| キー |
+|spec | Object |&#42;| |
+|spec.save | String |&#42;| 保存メソッド|
+|spec.restore | String |&#42;| 復元メソッド |
+|spec.dispose | String |&#42;| 破棄メソッド |
 
 
 

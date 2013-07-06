@@ -11,7 +11,7 @@ GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/comments/:comment_id
 |:-----|:-----|:--------:|:------------|
 |siteId | Number &#124; Object &#124; Function |&#42;| Site ID|
 |commentId | Number &#124; Object &#124; Function |&#42;| Comment ID|
-|params | Object | no | Options|
+|params | Object | no | オプション |
 |callback | Function | no| |
 
 

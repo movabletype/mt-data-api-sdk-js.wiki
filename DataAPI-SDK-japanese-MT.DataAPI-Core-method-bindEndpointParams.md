@@ -12,7 +12,7 @@ Bind parameters to route spec.
 
 
 
-## Returns
+## 戻り値
 String: Endpoint to witch parameters was bound
 
 ## 例

@@ -16,7 +16,7 @@ Execute function with specified options.
 
 
 
-## Returns
+## 戻り値
 XMLHttpRequest | null: Return XMLHttpRequest if request is sent
   via XMLHttpRequest. Return null if request is not sent
   via XMLHttpRequest (e.g. sent via iframe).

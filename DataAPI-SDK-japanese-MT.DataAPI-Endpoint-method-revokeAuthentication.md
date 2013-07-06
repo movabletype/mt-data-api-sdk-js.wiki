@@ -13,7 +13,7 @@ DELETE https://your-host/your-mt-api.cgi/v1/authentication
 
 
 
-## Returns
+## 戻り値
 XMLHttpRequest: A XMLHttpRequest object
 
 ## 例

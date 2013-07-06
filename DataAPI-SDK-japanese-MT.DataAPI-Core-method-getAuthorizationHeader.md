@@ -4,7 +4,7 @@ Get authorization request header.
  
 
 
-## Returns
+## 戻り値
 String | null: Header string. Return null if api object has no token.
 
 

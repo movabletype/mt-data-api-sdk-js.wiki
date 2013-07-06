@@ -10,7 +10,7 @@ Fetch session data.
 
 
 
-## Returns
+## 戻り値
 String: The data fetched
 
 

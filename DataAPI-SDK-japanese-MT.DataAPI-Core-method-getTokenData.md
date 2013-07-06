@@ -4,7 +4,7 @@ Get token data via current session store.
  
 
 
-## Returns
+## 戻り値
 Object: Token data
 
 

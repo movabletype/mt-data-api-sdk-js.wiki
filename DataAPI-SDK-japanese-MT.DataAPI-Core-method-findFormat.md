@@ -10,7 +10,7 @@ Get format by MIME Type.
 
 
 
-## Returns
+## 戻り値
 Object | null: Format. Return null if any format is not found.
 
 

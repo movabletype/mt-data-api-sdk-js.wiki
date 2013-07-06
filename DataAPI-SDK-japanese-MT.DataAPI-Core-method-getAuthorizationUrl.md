@@ -10,7 +10,7 @@ Get authorization URL.
 
 
 
-## Returns
+## 戻り値
 String: Authorization URL
 
 ## 例

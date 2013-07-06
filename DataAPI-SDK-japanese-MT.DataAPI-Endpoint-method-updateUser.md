@@ -15,7 +15,7 @@ PUT https://your-host/your-mt-api.cgi/v1/users/:user_id
 
 
 
-## Returns
+## 戻り値
 XMLHttpRequest: A XMLHttpRequest object
 
 ## 例

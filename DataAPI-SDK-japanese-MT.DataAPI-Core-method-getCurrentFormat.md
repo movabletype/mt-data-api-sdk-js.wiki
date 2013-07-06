@@ -4,7 +4,7 @@ Get current format of this object.
  
 
 
-## Returns
+## 戻り値
 Object: Format
 
 

@@ -14,7 +14,7 @@ POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/assets/upload
 
 
 
-## Returns
+## 戻り値
 XMLHttpRequest: Return a XMLHttpRequest object if request is sent
   via XMLHttpRequest. Return null if request is sent via IFRAME.
 

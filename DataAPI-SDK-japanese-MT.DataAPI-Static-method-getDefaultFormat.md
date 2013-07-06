@@ -2,5 +2,5 @@
 
 デフォルトのフォーマットを取得します
  
-## Returns
+## 戻り値
 Object: Format

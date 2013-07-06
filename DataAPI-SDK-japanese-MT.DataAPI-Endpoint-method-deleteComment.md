@@ -15,7 +15,7 @@ DELETE https://your-host/your-mt-api.cgi/v1/sites/:site_id/comments/:comment_id
 
 
 
-## Returns
+## 戻り値
 XMLHttpRequest: A XMLHttpRequest object
 
 ## 例

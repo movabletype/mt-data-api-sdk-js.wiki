@@ -10,7 +10,7 @@ Unserialize data.
 
 
 
-## Returns
+## 戻り値
 Object: Unserialized data
 
 

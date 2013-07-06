@@ -13,7 +13,7 @@ Send request to specified URL with params via XMLHttpRequest.
 
 
 
-## Returns
+## 戻り値
 XMLHttpRequest: 
 
 

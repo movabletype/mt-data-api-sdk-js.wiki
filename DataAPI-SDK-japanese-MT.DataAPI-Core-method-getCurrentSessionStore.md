@@ -4,7 +4,7 @@ Get current session store of this object.
  
 
 
-## Returns
+## 戻り値
 Object: Session store
 
 

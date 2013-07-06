@@ -10,7 +10,7 @@ Serialize data.
 
 
 
-## Returns
+## 戻り値
 String: Serialized data
 
 

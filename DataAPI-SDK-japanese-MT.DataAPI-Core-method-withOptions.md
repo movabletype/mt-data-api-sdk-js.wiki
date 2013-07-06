@@ -11,7 +11,7 @@ Execute function with specified options.
 
 
 
-## Returns
+## 戻り値
 : Return value of specified func
 
 ## 例

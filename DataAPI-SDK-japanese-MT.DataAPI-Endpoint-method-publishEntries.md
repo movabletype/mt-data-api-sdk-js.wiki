@@ -13,7 +13,7 @@ GET https://your-host/your-mt-api.cgi/v1/publish/entries
 
 
 
-## Returns
+## 戻り値
 XMLHttpRequest: A XMLHttpRequest object
 
 ## 例

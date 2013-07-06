@@ -3,5 +3,5 @@
 デフォルトのセッションの保存方法を取得します
 
 
-## Returns
+## 戻り値
 Object: SessionStore

@@ -4,7 +4,7 @@ Get API version.
  
 
 
-## Returns
+## 戻り値
 String: API version
 
 

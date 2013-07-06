@@ -9,6 +9,7 @@ GET https://your-host/your-mt-api.cgi/v1/publish/entries
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
+|params | Object | yes | Options |
 |callback | Function | no| |
 
 

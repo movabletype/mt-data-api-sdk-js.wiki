@@ -1,6 +1,6 @@
 # createEntry
 
-Create a new entry.
+ブログ記事を新規作成します
 ```text
 POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries
 ```
@@ -9,9 +9,9 @@ POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|siteId | Number &#124; Object &#124; Function |&#42;| Site ID|
-|entryData | Object &#124; HTMLFormElement |&#42;| A entry data|
-|callback | Function | no| |
+|siteId | Number &#124; Object &#124; Function |&#42;| ブログID |
+|entryData | Object &#124; HTMLFormElement |&#42;| 作成するブログ記事データ |
+|callback | Function | | |
 
 
 

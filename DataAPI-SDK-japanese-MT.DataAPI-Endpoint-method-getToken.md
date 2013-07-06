@@ -9,7 +9,7 @@ POST https://your-host/your-mt-api.cgi/v1/token
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|callback | Function | no| |
+|callback | Function | | |
 
 
 

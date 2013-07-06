@@ -1,6 +1,6 @@
 # deleteEntry
 
-Delete an entry.
+ブログ記事を削除します
 ```text
 DELETE https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id
 ```
@@ -9,9 +9,9 @@ DELETE https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|siteId | Number &#124; Object &#124; Function |&#42;| Site ID|
-|entryId | Number &#124; Object &#124; Function |&#42;| Entry ID|
-|callback | Function | no| |
+|siteId | Number &#124; Object &#124; Function |&#42;| ブログID |
+|entryId | Number &#124; Object &#124; Function |&#42;| ブログ記事ID |
+|callback | Function | | |
 
 
 

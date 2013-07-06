@@ -10,8 +10,8 @@ GET https://your-host/your-mt-api.cgi/v1/users/:user_id
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
 |userId | Number &#124; Object &#124; Function |&#42;| ユーザーID |
-|params | Object | no | オプション |
-|callback | Function | no| |
+|params | Object | | オプション |
+|callback | Function | | |
 
 
 

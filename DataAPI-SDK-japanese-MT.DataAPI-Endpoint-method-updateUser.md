@@ -11,7 +11,7 @@ PUT https://your-host/your-mt-api.cgi/v1/users/:user_id
 |:-----|:-----|:--------:|:------------|
 |userId | Number &#124; Object &#124; Function |&#42;| ユーザーID |
 |userData | Object &#124; HTMLFormElement |&#42;| 更新するユーザーデータ |
-|callback | Function | no| |
+|callback | Function | | |
 
 
 

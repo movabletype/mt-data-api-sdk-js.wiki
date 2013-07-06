@@ -1,6 +1,6 @@
 # publishEntries
 
-Rebuild the static archives.
+静的アーカイブを再構築します
 ```text
 GET https://your-host/your-mt-api.cgi/v1/publish/entries
 ```
@@ -9,7 +9,8 @@ GET https://your-host/your-mt-api.cgi/v1/publish/entries
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|callback | Function | no| |
+|params | Object | * | オプション |
+|callback | Function | | |
 
 
 

@@ -9,9 +9,9 @@ GET https://your-host/your-mt-api.cgi/v1/users/:user_id/sites
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|params | Object | no | オプション |
+|params | Object | | オプション |
 |userId | Number &#124; Object &#124; Function |&#42;| ユーザーID |
-|callback | Function | no| |
+|callback | Function | | |
 
 
 

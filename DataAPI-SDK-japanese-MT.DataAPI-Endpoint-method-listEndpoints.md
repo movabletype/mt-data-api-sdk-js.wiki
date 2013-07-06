@@ -9,10 +9,10 @@ GET https://your-host/your-mt-api.cgi/v1/endpoints
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|params | Object | no| |
-|params.includeComponents | String | no | Comma separated component IDs to retrieve|
-|params.excludeComponents | String | no | Comma separated component IDs to exclude|
-|callback | Function | no| |
+|params | Object | | |
+|params.includeComponents | String | | Comma separated component IDs to retrieve|
+|params.excludeComponents | String | | Comma separated component IDs to exclude|
+|callback | Function | | |
 
 
 

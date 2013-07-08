@@ -15,7 +15,7 @@ POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/assets/upload
 
 
 ## 戻り値
-XMLHttpRequest: XMLHttpRequest を利用してアップロードされた場合には XMLHttpRequest が返ります。IFRAME を利用した場合には null が返ります。
+XMLHttpRequest: XMLHttpRequestを利用してアップロードされた場合にはXMLHttpRequestが返ります。IFRAMEを利用した場合にはnullが返ります。
 
 ## 例
 ```javascript

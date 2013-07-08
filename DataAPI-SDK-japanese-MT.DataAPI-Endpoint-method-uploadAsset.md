@@ -1,6 +1,6 @@
 # uploadAsset
 
-Upload a file.
+ファイルをアップロードして、アイテムを新規作成します
 ```text
 POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/assets/upload
 ```
@@ -15,8 +15,7 @@ POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/assets/upload
 
 
 ## 戻り値
-XMLHttpRequest: Return a XMLHttpRequest object if request is sent
-  via XMLHttpRequest. Return null if request is sent via IFRAME.
+XMLHttpRequest: XMLHttpRequest を利用してアップロードされた場合には XMLHttpRequest が返ります。IFRAME を利用した場合には null が返ります。
 
 ## 例
 ```javascript

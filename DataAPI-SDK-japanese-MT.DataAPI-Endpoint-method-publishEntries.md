@@ -27,13 +27,13 @@ api.publishEntries({ids: "1,2,3"}, function(response) {
 
   if (response.status === 'Rebuilding') {
     if (response.restIds) {
-      // Rebuilding individual archives
+      // ブログ記事アーカイブを再構築しています
     else {
-      // Rebuilding index archives
+      // インデックステンプレートを再構築しています
     }
   }
   else if (response.status === 'Complete') {
-    // Complete
+    // 再構築が完了しました
   }
 });
 ```

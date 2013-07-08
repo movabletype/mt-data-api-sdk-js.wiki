@@ -22,12 +22,12 @@ XMLHttpRequest: A XMLHttpRequest object
 ```javascript
 api.getStatsProvider(siteId, function(response) {
   if (response.error) {
-    if (response.error.code === 404) {
-      // The statistics provider is not readied for this site
-    }
-    else {
-      // Handle error
-    }
+    // Handle error
+    return;
+  }
+
+  if (! response.id) {
+    // The statistics provider is not readied for this site
     return;
   }
 

@@ -1,6 +1,6 @@
 # getStatsProvider
 
-Retrieve a stats provider.
+指定したブログで設定済みのアクセス解析連携アドオンの情報を取得します
 ```text
 GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/stats/provider
 ```
@@ -22,12 +22,12 @@ XMLHttpRequest: XMLHttpRequestオブジェクト
 ```javascript
 api.getStatsProvider(siteId, function(response) {
   if (response.error) {
-    if (response.error.code === 404) {
-      // The statistics provider is not readied for this site
-    }
-    else {
-      // エラー処理
-    }
+    // エラー処理
+    return;
+  }
+
+  if (! response.id) {
+    // このブログには設定済みのアクセス解析連携アドオンがありません
     return;
   }
 

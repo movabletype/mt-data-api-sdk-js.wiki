@@ -11,7 +11,7 @@ You can pass a method parameter by various format.
 ```javascript
 var siteId = 1;
 api.listEntries(siteId, function(response) {
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```
 
@@ -22,7 +22,7 @@ var site = {
   id: 1
 };
 api.listEntries(site, function(response) {
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```
 
@@ -31,7 +31,7 @@ api.listEntries(site, function(response) {
 ```javascript
 var siteId = function() { return 1 };
 api.listEntries(siteId, function(response) {
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```
 
@@ -42,7 +42,7 @@ var site = {
   id: function() { return 1 }
 };
 api.listEntries(site, function(response) {
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```
 
@@ -55,7 +55,7 @@ You can pass query parameters and request body by various format.
 ```javascript
 var query = 'search=QUERY';
 api.listEntries(site, query, function(response) {
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```
 
@@ -66,7 +66,7 @@ var query = {
   search: 'QUERY'
 };
 api.listEntries(site, query, function(response) {
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```
 
@@ -79,7 +79,7 @@ api.listEntries(site, query, function(response) {
 <script type="text/javascript">
 var query = document.getElementById('search-form');
 api.listEntries(site, query, function(response) {
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 </script>
 ```
@@ -91,7 +91,7 @@ api.listEntries(site, query, function(response) {
 var query = new FormData();
 query.append('search', 'query');
 api.listEntries(site, query, function(response) {
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```
 
@@ -110,7 +110,7 @@ var data = {
   body: 'BODY'
 };
 api.updateEntry(site, entryId, data, function(response) {
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```
 
@@ -120,7 +120,7 @@ Or, you can simplly pass the data that had been retrieved from API.
 api.getEntry(site, entryId, function(entry) {
   entry.title = 'UPDATED TITLE';
   api.updateEntry(site, entryId, entry, function(response) {
-    // Do stuff
+    // レスポンスデータを使った処理
   });
 });
 ```
@@ -135,7 +135,7 @@ api.getEntry(site, entryId, function(entry) {
 <script type="text/javascript">
 var data = document.getElementById('entry-form');
 api.createEntry(site, data, function(response) {
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 </script>
 ```
@@ -162,11 +162,11 @@ var data = {
 };
 api.uploadAsset(siteId, data, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 </script>
 ```
@@ -184,11 +184,11 @@ var data = {
 };
 api.uploadAsset(siteId, data, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 </script>
 ```
@@ -200,7 +200,7 @@ var data = {
   file: getElementById('file-input').files[0]
 };
 api.uploadAsset(siteId, data, function(response) {
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```
 
@@ -211,7 +211,7 @@ var data = {
   file: getElementById('file-input')
 };
 api.uploadAsset(siteId, data, function(response) {
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```
 
@@ -224,7 +224,7 @@ api.uploadAsset(siteId, data, function(response) {
 <script type="text/javascript">
 var data = document.getElementById('asset-form');
 api.createEntry(site, data, function(response) {
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 </script>
 ```

@@ -23,10 +23,10 @@ XMLHttpRequest: XMLHttpRequestオブジェクト
 ```javascript
 api.updateTrackback(siteId, trackbackPingId, trackbackPingData, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```

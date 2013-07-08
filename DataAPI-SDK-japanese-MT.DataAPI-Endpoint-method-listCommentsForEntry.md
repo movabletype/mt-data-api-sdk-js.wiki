@@ -23,11 +23,11 @@ XMLHttpRequest: XMLHttpRequestオブジェクト
 ```javascript
 api.listCommentsForEntry(siteId, entryId, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```
 
@@ -39,10 +39,10 @@ var params = {
 };
 api.listCommentsForEntry(siteId, entryId, params, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```

@@ -26,7 +26,7 @@ Retrieve all endpoints.
 api.listEndpoints(function(response) {
   for (var i = 0; i < response.items; i++) {
     var endpoint = response.items[i];
-    // Do stuff
+    // レスポンスデータを使った処理
   }
 });
 ```
@@ -39,7 +39,7 @@ api.listEndpoints({
 }, function(response) {
   for (var i = 0; i < response.items; i++) {
     var endpoint = response.items[i];
-    // Do stuff
+    // レスポンスデータを使った処理
   }
 });
 ```
@@ -52,7 +52,7 @@ api.listEndpoints({
 }, function(response) {
   for (var i = 0; i < response.items; i++) {
     var endpoint = response.items[i];
-    // Do stuff
+    // レスポンスデータを使った処理
   }
 });
 ```

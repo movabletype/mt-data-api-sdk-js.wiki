@@ -22,11 +22,11 @@ XMLHttpRequest: XMLHttpRequestオブジェクト
 ```javascript
 api.listEntries(siteId, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```
 
@@ -40,10 +40,10 @@ var params = {
 };
 api.listEntries(siteId, params, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```

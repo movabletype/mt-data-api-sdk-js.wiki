@@ -22,11 +22,11 @@ XMLHttpRequest: XMLHttpRequestオブジェクト
 ```javascript
 api.listPermissionsForUser(userId, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```
 
@@ -38,10 +38,10 @@ var params = {
 };
 api.listPermissionsForUser(userId, params, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```

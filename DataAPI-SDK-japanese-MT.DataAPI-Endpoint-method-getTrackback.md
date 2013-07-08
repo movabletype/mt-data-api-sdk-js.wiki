@@ -23,11 +23,11 @@ XMLHttpRequest: XMLHttpRequestオブジェクト
 ```javascript
 api.getTrackback(siteId, trackbackPingId, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```
 
@@ -36,10 +36,10 @@ Or
 ```javascript
 api.getTrackback(siteId, trackbackPingId, {fields: "title,excerpt,url"}, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```

@@ -22,11 +22,11 @@ XMLHttpRequest: XMLHttpRequestオブジェクト
 ```javascript
 api.getUser(userId, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```
 
@@ -35,10 +35,10 @@ Or
 ```javascript
 api.getUser(userId, {fields: "displayName,email,url,userpicUrl"}, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```

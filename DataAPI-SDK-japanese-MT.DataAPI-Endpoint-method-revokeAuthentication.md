@@ -20,10 +20,10 @@ XMLHttpRequest: XMLHttpRequestオブジェクト
 ```javascript
 api.revokeAuthentication(function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```

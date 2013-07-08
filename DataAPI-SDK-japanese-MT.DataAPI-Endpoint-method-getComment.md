@@ -1,6 +1,6 @@
 # getComment
 
-Retrieve a comment.
+コメントのデータを取得します
 ```text
 GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/comments/:comment_id
 ```
@@ -10,7 +10,7 @@ GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/comments/:comment_id
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
 |siteId | Number &#124; Object &#124; Function |&#42;| ブログID |
-|commentId | Number &#124; Object &#124; Function |&#42;| Comment ID|
+|commentId | Number &#124; Object &#124; Function |&#42;| コメントID |
 |params | Object | | オプション |
 |callback | Function | | |
 
@@ -23,11 +23,11 @@ XMLHttpRequest: XMLHttpRequestオブジェクト
 ```javascript
 api.getComment(siteId, commentId, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```
 
@@ -36,10 +36,10 @@ Or
 ```javascript
 api.getComment(siteId, commentId, {fields: "date,body,parent"}, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```

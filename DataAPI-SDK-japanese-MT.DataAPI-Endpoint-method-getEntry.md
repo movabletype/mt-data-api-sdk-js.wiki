@@ -1,6 +1,6 @@
 # getEntry
 
-ブログ記事の情報を取得します
+ブログ記事のデータを取得します
 ```text
 GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id
 ```
@@ -23,11 +23,11 @@ XMLHttpRequest: XMLHttpRequestオブジェクト
 ```javascript
 api.getEntry(siteId, entryId, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```
 
@@ -36,10 +36,10 @@ Or
 ```javascript
 api.getEntry(siteId, entryId, {fields: "title,permalink,date"}, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```

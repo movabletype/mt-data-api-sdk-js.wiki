@@ -26,7 +26,7 @@ api.getStatsProvider(siteId, function(response) {
       // The statistics provider is not readied for this site
     }
     else {
-      // Handle error
+      // エラー処理
     }
     return;
   }

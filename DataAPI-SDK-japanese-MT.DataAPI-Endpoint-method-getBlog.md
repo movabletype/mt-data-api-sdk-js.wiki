@@ -22,11 +22,11 @@ XMLHttpRequest: XMLHttpRequestオブジェクト
 ```javascript
 api.getBlog(blogId, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```
 
@@ -35,10 +35,10 @@ Or
 ```javascript
 api.getBlog(blogId, {fields: "name,description,url,archiveUrl"}, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```

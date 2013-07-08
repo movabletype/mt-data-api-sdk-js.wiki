@@ -1,6 +1,6 @@
 # listComments
 
-Retrieve a list of comments.
+コメントの一覧を取得します
 ```text
 GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/comments
 ```
@@ -22,11 +22,11 @@ XMLHttpRequest: XMLHttpRequestオブジェクト
 ```javascript
 api.listComments(siteId, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```
 
@@ -38,10 +38,10 @@ var params = {
 };
 api.listComments(siteId, params, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```

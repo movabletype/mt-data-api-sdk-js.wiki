@@ -27,13 +27,13 @@ api.authenticate({
   remember: true
 }, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
   api.storeTokenData(response);
   api.listEntries(blogId, function(response) {
-    // Do stuff
+    // レスポンスデータを使った処理
   });
 });
 ```

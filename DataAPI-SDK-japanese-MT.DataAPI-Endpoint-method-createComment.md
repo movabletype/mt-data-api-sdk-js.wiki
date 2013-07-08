@@ -1,6 +1,6 @@
-# createComment
+# createComment 
 
-Create a new comment.
+コメントを新規作成します
 ```text
 POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id/comments
 ```
@@ -11,7 +11,7 @@ POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id/comme
 |:-----|:-----|:--------:|:------------|
 |siteId | Number &#124; Object &#124; Function |&#42;| ブログID |
 |entryId | Number &#124; Object &#124; Function |&#42;| ブログ記事ID |
-|commentData | Object &#124; HTMLFormElement |&#42;| A comment data|
+|commentData | Object &#124; HTMLFormElement |&#42;| 作成するコメントデータ |
 |callback | Function | | |
 
 
@@ -23,10 +23,10 @@ XMLHttpRequest: XMLHttpRequestオブジェクト
 ```javascript
 api.createComment(siteId, entryId, commentData, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```

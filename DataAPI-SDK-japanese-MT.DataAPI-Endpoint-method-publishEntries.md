@@ -21,7 +21,7 @@ XMLHttpRequest: XMLHttpRequestオブジェクト
 ```javascript
 api.publishEntries({ids: "1,2,3"}, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 

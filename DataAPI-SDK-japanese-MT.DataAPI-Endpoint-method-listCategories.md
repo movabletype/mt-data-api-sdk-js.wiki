@@ -1,6 +1,6 @@
 # listCategories
 
-Retrieve a list of categories.
+カテゴリの一覧を取得します
 ```text
 GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/categories
 ```
@@ -22,11 +22,11 @@ XMLHttpRequest: XMLHttpRequestオブジェクト
 ```javascript
 api.listCategories(siteId, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```
 
@@ -38,10 +38,10 @@ var params = {
 };
 api.listCategories(siteId, params, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```

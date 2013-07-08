@@ -1,6 +1,6 @@
 # deleteComment
 
-Delete a comment.
+コメントを削除します
 ```text
 DELETE https://your-host/your-mt-api.cgi/v1/sites/:site_id/comments/:comment_id
 ```
@@ -10,7 +10,7 @@ DELETE https://your-host/your-mt-api.cgi/v1/sites/:site_id/comments/:comment_id
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
 |siteId | Number &#124; Object &#124; Function |&#42;| ブログID |
-|commentId | Number &#124; Object &#124; Function |&#42;| Comment ID|
+|commentId | Number &#124; Object &#124; Function |&#42;| コメントID |
 |callback | Function | | |
 
 
@@ -22,10 +22,10 @@ XMLHttpRequest: XMLHttpRequestオブジェクト
 ```javascript
 api.deleteComment(siteId, commentId, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```

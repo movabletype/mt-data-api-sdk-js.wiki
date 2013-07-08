@@ -22,10 +22,10 @@ XMLHttpRequest: XMLHttpRequestオブジェクト
 ```javascript
 api.updateUser(userId, userData, function(response) {
   if (response.error) {
-    // Handle error
+    // エラー処理
     return;
   }
 
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```

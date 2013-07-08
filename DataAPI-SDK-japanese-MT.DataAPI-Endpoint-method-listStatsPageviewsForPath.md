@@ -1,6 +1,6 @@
 # listStatsPageviewsForPath
 
-Retrieve a list of pageviews stats for each path.
+パスごとのページビューの一覧を取得します
 ```text
 GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/stats/path/pageviews
 ```
@@ -22,7 +22,7 @@ XMLHttpRequest: XMLHttpRequestオブジェクト
 var condition = {
   startDate: '2013-01-01',
   endDate:   '2013-01-31',
-  path:      '/' // optional
+  path:      '/' // 任意で指定可能
 };
 api.listStatsPageviewsForPath(siteId, condition, function(response) {
   if (response.error) {

@@ -1,6 +1,6 @@
 # listStatsVisitsForPath
 
-Retrieve a list of pageviews stats for each path.
+Retrieve a list of visits stats for each path.
 ```text
 GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/stats/path/visits
 ```

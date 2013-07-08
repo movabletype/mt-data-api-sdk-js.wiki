@@ -1,6 +1,6 @@
 # listStatsVisitsForDate
 
-Retrieve a list of pageviews stats for each date.
+Retrieve a list of visits stats for each date.
 ```text
 GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/stats/date/visits
 ```

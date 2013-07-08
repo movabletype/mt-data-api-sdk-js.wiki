@@ -1,37 +1,37 @@
 # listEndpoints
 
-Retrieve a list of endpoints.
+エンドポイントの一覧を取得します
 ```text
 GET https://your-host/your-mt-api.cgi/v1/endpoints
 ```
  
 
-## パラメータ
-| パラメータ名 | タイプ | 必須 | 説明 |
+## Parameters
+| Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
-|params | Object | | |
-|params.includeComponents | String | | Comma separated component IDs to retrieve|
-|params.excludeComponents | String | | Comma separated component IDs to exclude|
-|callback | Function | | |
+|params | Object |  |
+|params.includeComponents | String | | 結果に含めるコンポーネントのIDのリスト(カンマ区切り) |
+|params.excludeComponents | String | | 結果から除外するコンポーネントのIDのリスト(カンマ区切り) |
+|callback | Function | no| |
 
 
 
-## 戻り値
-XMLHttpRequest: XMLHttpRequestオブジェクト
+## Returns
+XMLHttpRequest: A XMLHttpRequest object
 
-## 例
-Retrieve all endpoints.
+## Example
+全てのエンドポイントを取得する
 
 ```javascript
 api.listEndpoints(function(response) {
   for (var i = 0; i < response.items; i++) {
     var endpoint = response.items[i];
-    // レスポンスデータを使った処理
+    // 各エンドポイントに対する処理
   }
 });
 ```
 
-Retrieve endpoints only from specified module.
+指定したコンポーネント(プラグイン)で追加されたエンドポイントだけを取得する　
 
 ```javascript
 api.listEndpoints({
@@ -39,12 +39,12 @@ api.listEndpoints({
 }, function(response) {
   for (var i = 0; i < response.items; i++) {
     var endpoint = response.items[i];
-    // レスポンスデータを使った処理
+    // 各エンドポイントに対する処理
   }
 });
 ```
 
-Retrieve all endpoints except for core.
+MT本体に含まれるエンドポイントを除外して、コンポーネント(プラグイン)で追加されたエンドポイントだけを取得する
 
 ```javascript
 api.listEndpoints({
@@ -52,7 +52,7 @@ api.listEndpoints({
 }, function(response) {
   for (var i = 0; i < response.items; i++) {
     var endpoint = response.items[i];
-    // レスポンスデータを使った処理
+    // 各エンドポイントに対する処理
   }
 });
 ```

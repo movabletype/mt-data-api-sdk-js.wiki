@@ -17,7 +17,7 @@ GET https://your-host/your-mt-api.cgi/v1/endpoints
 
 
 ## Returns
-XMLHttpRequest: A XMLHttpRequest object
+XMLHttpRequest: XMLHttpRequestオブジェクト
 
 ## Example
 全てのエンドポイントを取得する

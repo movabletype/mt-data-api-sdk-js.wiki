@@ -1,6 +1,6 @@
 # getTrackback
 
-Retrieve a trackback ping.
+トラックバックのデータを取得します
 ```text
 GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/trackbacks/:ping_id
 ```
@@ -10,7 +10,7 @@ GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/trackbacks/:ping_id
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
 |siteId | Number &#124; Object &#124; Function |&#42;| ブログID |
-|trackbackPingId | Number &#124; Object &#124; Function |&#42;| TrackbackPing ID|
+|trackbackPingId | Number &#124; Object &#124; Function |&#42;| トラックバックピングID|
 |params | Object | | オプション |
 |callback | Function | | |
 

@@ -1,6 +1,6 @@
 # listTrackbacks
 
-Retrieve a list of trackback pings.
+トラックバックの一覧を取得します
 ```text
 GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/trackbacks
 ```

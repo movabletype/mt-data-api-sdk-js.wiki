@@ -1,6 +1,6 @@
 # deleteTrackback
 
-Delete a trackback ping.
+トラックバックを削除します
 ```text
 DELETE https://your-host/your-mt-api.cgi/v1/sites/:site_id/trackbacks/:ping_id
 ```
@@ -10,7 +10,7 @@ DELETE https://your-host/your-mt-api.cgi/v1/sites/:site_id/trackbacks/:ping_id
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
 |siteId | Number &#124; Object &#124; Function |&#42;| ブログID |
-|trackbackPingId | Number &#124; Object &#124; Function |&#42;| TrackbackPing ID|
+|trackbackPingId | Number &#124; Object &#124; Function |&#42;| トラックバックピングID|
 |callback | Function | | |
 
 

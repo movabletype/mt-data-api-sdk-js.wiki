@@ -102,8 +102,7 @@ api.listEntries(site, query, function(response) {
 ### Object
 
 ```javascript
-// データの内容は正確である必要はなく、
-// 必要なデータのみが入った Object で問題はありません。
+// データの内容は正確である必要はなく、必要なデータのみが入ったObjectを渡すことができます。
 // また不必要なデータが入っていても問題はありません。
 var data = {
   title: 'TITLE',

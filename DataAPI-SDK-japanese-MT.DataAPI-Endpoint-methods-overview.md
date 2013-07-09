@@ -225,7 +225,7 @@ api.uploadAsset(siteId, data, function(response) {
 </form>
 <script type="text/javascript">
 var data = document.getElementById('asset-form');
-api.createEntry(site, data, function(response) {
+api.uploadAsset(siteId, data, function(response) {
   // レスポンスデータを使った処理
 });
 </script>
@@ -237,7 +237,7 @@ api.createEntry(site, data, function(response) {
 
 ```javascript
 api.createEntry(site, data, function(response) {
-  console.log(response); // デシリアライズされたレスポンスデータ
+  console.log(response); // アンシリアライズされたレスポンスデータ
 });
 ```
 
@@ -248,7 +248,7 @@ api.createEntry(site, data, function(response) {
   if (response.error) {
     console.log(response.error.code);    // HTTPレスポンスコード
     console.log(response.error.message); // エラーメッセージ
-    console.log(response.error.data);    // 現在のエラーがエラーに関する追加のデータを持っている場合
+    console.log(response.error.data);    // 現在のエラーが追加のデータを持っている場合
   }
 });
 ```

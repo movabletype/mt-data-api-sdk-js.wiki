@@ -1,6 +1,7 @@
 # loadEndpoints
 
 Load endpoint from DataAPI dynamically.
+This method is executed executed synchronously.
  
 
 ## Parameters
@@ -9,9 +10,6 @@ Load endpoint from DataAPI dynamically.
 |params | Object | no| |
 |params.includeComponents | String | no | Comma separated component IDs to load|
 |params.excludeComponents | String | no | Comma separated component IDs to exclude|
-
-
-
 
 
 ## Example

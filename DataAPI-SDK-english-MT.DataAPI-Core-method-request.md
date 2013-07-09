@@ -1,6 +1,6 @@
 # request
 
-Execute function with specified options.
+Send a request to the endpoint with specified parameters.
  
 
 ## Parameters

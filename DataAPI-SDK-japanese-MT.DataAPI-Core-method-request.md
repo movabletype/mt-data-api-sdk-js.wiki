@@ -1,25 +1,23 @@
 # request
 
-Execute function with specified options.
- 
+指定されたパラメータを用いて、エンドポイントにリクエストを送ります
 
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|method | String |&#42;| Request method|
-|endpoint | String |&#42;| Endpoint to request|
-|queryParameter | String &#124; Object | | |
-|requestData | String &#124; Object &#124; HTMLFormElement &#124; FormData | | |
-|requestData.{the-key-requires-json-text}|String &#124; Object &#124; HTMLFormElement | | Can specify json-text value by string or object or HTMLFormElement. Serialize automatically if object or HTMLFormElement is passed.|
-|requestData.{the-key-requires-file}|HTMLInputElement &#124; File | | Can specify file value by HTMLInputElement or File object.|
+|method | String |&#42;| リクエストメソッド|
+|endpoint | String |&#42;| エンドポイント |
+|queryParameter | String &#124; Object | | クエリーパラメータ |
+|requestData | String &#124; Object &#124; HTMLFormElement &#124; FormData | | リクエストデータ |
+|requestData.{JSON文字列が期待されるキー}|String &#124; Object &#124; HTMLFormElement | | JSON文字列が期待されるキーに対しては、「文字列」「Object」「HTMLFormElement」のいずれかの形式で値を渡すことができます。「Object」や「HTMLFormElement」が渡された場合には自動でシリアライズされます。|
+|requestData.{ファイルが期待されるキー}|HTMLInputElement &#124; File | | ファイルが期待されるキーに対しては、「HTMLInputElement」か「Fileオブジェクト」を渡すことができます |
 |callback | Function | | |
 
 
 
 ## 戻り値
-XMLHttpRequest | null: Return XMLHttpRequest if request is sent
-  via XMLHttpRequest. Return null if request is not sent
-  via XMLHttpRequest (e.g. sent via iframe).
+XMLHttpRequest | null: リクエストがXMLHttpRequestで送信された場合には、XMLHttpRequestオブジェクトが返されます。IFRAME など、XMLHttpRequest以外の方法で送信された場合には、nullが返されます。
+
 
 ## 例
 ```javascript
@@ -29,6 +27,6 @@ var verb  = 'GET',
       search: 'QUERY'
     };
 api.request(verb, route, query, function(response) {
-  // Do stuff
+  // レスポンスデータを使った処理
 });
 ```

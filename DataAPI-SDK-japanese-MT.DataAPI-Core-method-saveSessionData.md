@@ -1,13 +1,13 @@
 # saveSessionData
 
-Save session data.
+セッションデータを保存します
  
 
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|name | String |&#42;| The name of session|
-|data | Object |&#42;| The data to save|
+|name | String |&#42;| セッションの名前 |
+|data | Object |&#42;| セッションデータ |
 
 
 

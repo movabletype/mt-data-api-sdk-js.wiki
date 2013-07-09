@@ -35,7 +35,7 @@ api.listEntries(siteId, function(response) {
 });
 ```
 
-### `id`プロパティが関数であるオブジェクト
+### `id`プロパティが関数であるObject
 
 ```javascript
 var site = {

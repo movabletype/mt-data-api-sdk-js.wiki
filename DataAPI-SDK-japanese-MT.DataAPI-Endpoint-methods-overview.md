@@ -1,12 +1,12 @@
-# Overview - Accessing API endpoint
+# 概要 - エンドポイントにアクセスするメソッド
 
-## Method paramaters
+## メソッドパラメータ
 
-The `:site_id` is called a method parameter for the `/:site_id/entries` endpoint.
+エンドポイントの仕様の中の `route` 要素 (例えば `/:site_id/entries`) に含まれる、`:site_id` のような部分をメソッドパラメータと呼びます。
 
-You can pass a method parameter by various format.
+エンドポイントにアクセスするメソッドに関しては、以下のように様々な形式でこのメソッドパラメータを指定することができます。
 
-### By the number
+### 数値
 
 ```javascript
 var siteId = 1;
@@ -15,7 +15,7 @@ api.listEntries(siteId, function(response) {
 });
 ```
 
-### By the object
+### Object
 
 ```javascript
 var site = {
@@ -26,7 +26,7 @@ api.listEntries(site, function(response) {
 });
 ```
 
-### By the function
+### 関数
 
 ```javascript
 var siteId = function() { return 1 };
@@ -35,7 +35,7 @@ api.listEntries(siteId, function(response) {
 });
 ```
 
-### By the function through the object
+### `id`プロパティが関数であるオブジェクト
 
 ```javascript
 var site = {
@@ -46,11 +46,11 @@ api.listEntries(site, function(response) {
 });
 ```
 
-## Query parameters and request body
+## クエリパラメータとリクエストボディ
 
-You can pass query parameters and request body by various format.
+クエリパラメータやリクエストボディは以下のように様々な形式で指定することができます。
 
-### By the string
+### 文字列
 
 ```javascript
 var query = 'search=QUERY';
@@ -59,7 +59,7 @@ api.listEntries(site, query, function(response) {
 });
 ```
 
-### By the object
+### Object
 
 ```javascript
 var query = {
@@ -70,7 +70,7 @@ api.listEntries(site, query, function(response) {
 });
 ```
 
-### By the HTMLFormElement object
+### HTMLFormElementオブジェクト
 
 ```html
 <form id="search-form">
@@ -84,7 +84,7 @@ api.listEntries(site, query, function(response) {
 </script>
 ```
 
-### By the FormData object
+### FormDataオブジェクト
 
 ```javascript
 // This code requires that your browser had implemented FormData.
@@ -95,16 +95,16 @@ api.listEntries(site, query, function(response) {
 });
 ```
 
-## Resource in request body
+## リクエストボディで指定するリソース
 
-You can pass a resource to create or update by various format.
+新規作成時やアップデート時に指定するリソースは、以下のように様々な形式で指定することができます。
 
-### By the object
+### Object
 
 ```javascript
-// The resource data does not require strictness.
-// Requires only values you want to create or to update.
-// Allows including Unnecessary value.
+// データの内容は正確である必要はなく、
+// 必要なデータのみが入った Object で問題はありません。
+// また不必要なデータが入っていても問題はありません。
 var data = {
   title: 'TITLE',
   body: 'BODY'
@@ -114,7 +114,7 @@ api.updateEntry(site, entryId, data, function(response) {
 });
 ```
 
-Or, you can simplly pass the data that had been retrieved from API.
+APIから取得したデータをそのまま渡すこともできます。
 
 ```javascript
 api.getEntry(site, entryId, function(entry) {
@@ -125,7 +125,7 @@ api.getEntry(site, entryId, function(entry) {
 });
 ```
 
-### By the HTMLFormElement
+### HTMLFormElementオブジェクト
 
 ```html
 <form id="entry-form">
@@ -140,12 +140,13 @@ api.createEntry(site, data, function(response) {
 </script>
 ```
 
-## Send a file
+## ファイルの送信
 
-You can pass a file by various format.
+ファイルに関してもいくつかの方法で指定することができます。
 
-However, you must not forget that in every way, you can not open file selection using JavaScript in IE. The following code makes a security error in IE.
+ただどの方法を利用する場合においても、ファイルの指定に関しては一つ注意の必要な点があります。それは、IEではJavaScriptでファイル選択ダイアログを開いた場合に、セキュリティ上の制限からJavaScriptでファイルを送信することができなくなります。
 
+例えば以下のコードで送信しようとした場合、IEではセキュリティエラーが発生します。
 ```html
 <form>
   <input type="file" name="file" id="file" />
@@ -171,7 +172,7 @@ api.uploadAsset(siteId, data, function(response) {
 </script>
 ```
 
-You should rewrite these cases as follows.
+このケースでは、以下のようにLABEL要素を使って書き換えることでこの制限を回避することができます。
 
 ```html
 <form>
@@ -193,7 +194,9 @@ api.uploadAsset(siteId, data, function(response) {
 </script>
 ```
 
-### By the File object
+以下、ファイルの指定方法の説明になります
+
+### Fileオブジェクト
 
 ```javascript
 var data = {
@@ -204,7 +207,7 @@ api.uploadAsset(siteId, data, function(response) {
 });
 ```
 
-### By the HTMLInputElement
+### HTMLInputElementオブジェクト
 
 ```javascript
 var data = {
@@ -215,7 +218,7 @@ api.uploadAsset(siteId, data, function(response) {
 });
 ```
 
-### By the HTMLFormElement
+### HTMLFormElementオブジェクト
 
 ```html
 <form id="asset-form">
@@ -229,24 +232,24 @@ api.createEntry(site, data, function(response) {
 </script>
 ```
 
-## Response object
+## レスポンスデータ
 
-### When succeeded
+### 成功時
 
 ```javascript
 api.createEntry(site, data, function(response) {
-  console.log(response); // Response data
+  console.log(response); // デシリアライズされたレスポンスデータ
 });
 ```
 
-### When error
+### エラー発生時
 
 ```javascript
 api.createEntry(site, data, function(response) {
   if (response.error) {
-    console.log(response.error.code);    // The HTTP response code
-    console.log(response.error.message); // The error message
-    console.log(response.error.data);    // If current error has some optional data
+    console.log(response.error.code);    // HTTPレスポンスコード
+    console.log(response.error.message); // エラーメッセージ
+    console.log(response.error.data);    // 現在のエラーがエラーに関する追加のデータを持っている場合
   }
 });
 ```

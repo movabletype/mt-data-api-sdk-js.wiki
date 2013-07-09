@@ -1,10 +1,7 @@
 # newXMLHttpRequest
 
-Create XMLHttpRequest by higher browser compatibility way.
- 
+ブラウザ互換性の高い方法でXMLHttpRequestを作成します
 
 
 ## 戻り値
-XMLHttpRequest: Created XMLHttpRequest
-
-
+XMLHttpRequest: XMLHttpRequestオブジェクト

@@ -1,16 +1,14 @@
 # unserializeData
 
-Unserialize data.
+データをアンシリアライズします
  
 
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|data | String |&#42;| The data to unserialize|
+|data | String |&#42;| アンシリアライズするデータ |
 
 
 
 ## 戻り値
-Object: Unserialized data
-
-
+Object: アンシリアライズされたデータ

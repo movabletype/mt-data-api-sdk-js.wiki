@@ -1,13 +1,13 @@
 # on
 
-Register callback to instance.
+呼び出したインスタンスのみで実行されるコールバックを登録します
  
 
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|key | String |&#42;| Event name|
-|callback | Function |&#42;| Callback function|
+|key | String |&#42;| イベント名 |
+|callback | Function |&#42;| コールバック |
 
 
 

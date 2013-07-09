@@ -1,10 +1,7 @@
 # getCurrentFormat
 
-Get current format of this object.
- 
+オブジェクトで使われる現在のフォーマットを取得します
 
 
 ## 戻り値
-Object: Format
-
-
+Object: フォーマット

@@ -1,15 +1,13 @@
 # generateEndpointMethods
 
-Generate methods to access endpoint.
+オブジェクトにエンドポイントにアクセスするメソッドを追加します
  
 
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|endpoints | Array.Object |&#42;| Endpoints to register|
-|endpoints.{i}|Object |&#42;||
-
-
+|endpoints | Array.Object |&#42;| |
+|endpoints.{i}|Object |&#42;| エンドポイントの仕様 |
 
 
 

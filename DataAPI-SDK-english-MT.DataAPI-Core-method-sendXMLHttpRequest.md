@@ -14,6 +14,4 @@ Send request to specified URL with params via XMLHttpRequest.
 
 
 ## Returns
-XMLHttpRequest: 
-
-
+XMLHttpRequest: A XMLHttpRequest Object

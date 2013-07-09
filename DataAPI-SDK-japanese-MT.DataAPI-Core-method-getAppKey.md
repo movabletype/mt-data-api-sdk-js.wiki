@@ -1,11 +1,8 @@
 # getAppKey
 
-Get application key of this object.
- 
+アプリケーションのキーを取得します
 
 
 ## 戻り値
-String: Application key
-  This value is used for the session store.
-
-
+String: キー
+この値は主にセッションストアの内部で利用されます

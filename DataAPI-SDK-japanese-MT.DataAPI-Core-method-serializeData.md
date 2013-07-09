@@ -1,16 +1,14 @@
 # serializeData
 
-Serialize data.
+データをシリアライズします
  
 
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|data | Object |&#42;| The data to serialize|
+|data | Object |&#42;| シリアライズするデータ |
 
 
 
 ## 戻り値
-String: Serialized data
-
-
+String: シリアライズされたデータ

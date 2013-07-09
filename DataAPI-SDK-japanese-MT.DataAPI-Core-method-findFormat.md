@@ -1,16 +1,15 @@
 # findFormat
 
-Get format by MIME Type.
+指定したMIMEタイプに対応するシリアライズのためのフォーマットを取得します
  
 
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|mimeType | String |&#42;| MIME Type|
+|mimeType | String |&#42;| MIMEタイプ |
 
 
 
 ## 戻り値
-Object | null: Format. Return null if any format is not found.
-
+Object | null: 対応したフォーマットが見つかればフォーマットのObjectを、見つからなかれば null を返します
 

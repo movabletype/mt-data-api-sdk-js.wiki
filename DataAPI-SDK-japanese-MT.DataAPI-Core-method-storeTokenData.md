@@ -1,18 +1,15 @@
 # storeTokenData
 
-Store token data via current session store.
- 
+セッションデータを保存します
+
 
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|tokenData | Object |&#42;| The token data|
-|tokenData.accessToken | String |&#42;| access token|
-|tokenData.expiresIn | String |&#42;| The number of seconds
-    until access token becomes invalid|
-|tokenData.sessionId | String |&#42;|[optional] session ID|
-
-
+|tokenData | Object |&#42;| セッションのデータ |
+|tokenData.accessToken | String |&#42;| アクセストークン |
+|tokenData.expiresIn | String |&#42;| アクセストークンが有効期限切れになるまでの秒数 |
+|tokenData.sessionId | String | | セッションID |
 
 
 

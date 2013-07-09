@@ -1,17 +1,17 @@
 # getAuthorizationUrl
 
-Get authorization URL.
+認証を行うURLを取得します
  
 
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|redirectUrl | String |&#42;| The user is redirected to this URL with "#_login" if authorization succeeded.|
+|redirectUrl | String |&#42;| 認証に成功した場合に、ここで指定した値の後ろに"#&#45;login"を付加したURLにリダイレクトされます |
 
 
 
 ## 戻り値
-String: Authorization URL
+String: 認証を行うURL
 
 ## 例
 ```javascript

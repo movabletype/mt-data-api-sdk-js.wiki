@@ -10,7 +10,7 @@ Store token data via current session store.
 |tokenData.accessToken | String | yes | access token|
 |tokenData.expiresIn | String | yes | The number of seconds
     until access token becomes invalid|
-|tokenData.sessionId | String | yes|[optional] session ID|
+|tokenData.sessionId | String | no | session ID|
 
 
 

@@ -1,13 +1,13 @@
 # trigger
 
-Trigger event.
-First, run global level callbacks. Then, run instance level callbacks.
+イベントを実行します
+最初にグローバルなコールバックが実行され、次にオブジェクト毎のコールバックが実行されます
  
 
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|key | String |&#42;| Event name|
+|key | String |&#42;| イベント名 |
 
 
 

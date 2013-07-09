@@ -1,19 +1,18 @@
 # bindEndpointParams
 
-Bind parameters to route spec.
+エンドポイントのURLの仕様にパラメータを埋め込みます
  
-
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
-|route | String |&#42;| Specification of route|
-|params | Object |&#42;| parameters|
-|params.{key}|Number &#124; Object &#124; Function |&#42;| Value to bind|
+|route | String |&#42;| URLの仕様 |
+|params | Object |&#42;| パラメータ |
+|params.{key}|Number &#124; Object &#124; Function |&#42;| 埋め込む値 |
 
 
 
 ## 戻り値
-String: Endpoint to witch parameters was bound
+String: パラメータの埋め込まれたエンドポイントのURL
 
 ## 例
 ```javascript

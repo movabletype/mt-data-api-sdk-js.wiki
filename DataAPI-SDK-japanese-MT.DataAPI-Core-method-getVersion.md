@@ -1,10 +1,7 @@
 # getVersion
 
-Get API version.
- 
+APIのバーションを取得します
 
 
 ## 戻り値
-String: API version
-
-
+String: バージョン

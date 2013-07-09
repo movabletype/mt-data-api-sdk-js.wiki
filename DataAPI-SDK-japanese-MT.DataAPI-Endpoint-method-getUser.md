@@ -1,6 +1,6 @@
 # getUser
 
-ユーザー情報を取得します
+ユーザーのデータを取得します
 ```text
 GET https://your-host/your-mt-api.cgi/v1/users/:user_id
 ```

@@ -1,10 +1,7 @@
 # getAuthorizationHeader
 
-Get authorization request header.
+認証を必要とするエンドポイントに送信するリクエストヘッダを取得します
  
 
-
 ## 戻り値
-String | null: Header string. Return null if api object has no token.
-
-
+String | null: オブジェクトがトークンを持っていればヘッダの文字列を、持っていなければ null を返します

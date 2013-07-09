@@ -1,10 +1,10 @@
 # getCurrentSessionStore
 
-Get current session store of this object.
+オブジェクトで使われる現在のセッションストアを取得します
  
 
 
 ## 戻り値
-Object: Session store
+Object: セッションストア
 
 

@@ -20,10 +20,10 @@
 // エンドポイントへのアクセスは非同期で実行されます
 api.withOptions({async: false}, function() {
   api.listEntries(1, function() {
-    // ここでは {async: false}、つまり同期的に実行されます
+    // このエンドポイントへのアクセスは同期的に実行されます
   });
 });
 api.listEntries(1, function() {
-  // ここでは {async: true}、つまり非同期的に実行されます
+  // このエンドポイントへのアクセスは非同期的に実行されます
 });
 ```

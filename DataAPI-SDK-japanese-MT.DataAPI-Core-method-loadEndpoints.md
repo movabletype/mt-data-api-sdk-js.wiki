@@ -21,7 +21,7 @@ api.loadEndpoints({
   includeComponents: 'your-extension-module'
 });
 api.getDataViaYourExtensionModule(function(response) {
-  // 各エンドポイントに対する処理
+  // レスポンスデータを使った処理
 });
 ```
 
@@ -32,6 +32,6 @@ api.loadEndpoints({
   excludeComponents: 'core'
 });
 api.getDataViaYourExtensionModule(function(response) {
-  // 各エンドポイントに対する処理
+  // レスポンスデータを使った処理
 });
 ```

@@ -1,10 +1,10 @@
 # getTokenData
 
-Get token data via current session store.
+トークンのデータを取得します
  
 
 
 ## 戻り値
-Object: Token data
+Object: トークンのデータ
 
 

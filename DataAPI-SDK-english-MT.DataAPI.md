@@ -91,3 +91,5 @@ The MT.DataAPI is a client object for accessing to the Movable Type DataAPI.
   [[initialize|DataAPI SDK english MT.DataAPI Event initialize]] |
   [[error|DataAPI SDK english MT.DataAPI Event error]] |
   [[authorizationRequired|DataAPI SDK english MT.DataAPI Event authorizationRequired]]
+
+* [[Implementation notes|DataAPI SDK english MT.DataAPI Implementation notes]]

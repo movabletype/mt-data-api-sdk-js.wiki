@@ -1,1 +1,1 @@
-# Implementation notes
+# 実装の詳細

@@ -11,7 +11,7 @@
 |options.sessionDomain|String||セッションのドメイン<br />クッキーを利用する場合、クッキーのドメインとして利用されます|
 |options.sessionPath|String||セッションのパス<br />クッキーを利用する場合、クッキーのパスとして利用されます|
 |options.async|String||真の場合、非同期でHTTPリクエストを送信します<br />デフォルト値は真です|
-|options.cache|String||偽の場合、HTTPリクエストにキャッシュを回避するためのパラメータが自動で付加されます<br />デフォルト値は偽です|
+|options.cache|String||偽の場合、HTTPリクエストにキャッシュを回避するためのパラメータ"&#x5F;"が自動で付加されます<br />デフォルト値は真です|
 |options.disableFormData|String||偽の場合、ブラウザに実装されていればHTTPリクエストの送信時にFormDataオブジェクトを利用します<br />デフォルト値は偽です|
 
 ## 例
@@ -34,7 +34,7 @@ var api = new DataAPI({
   sessionDomain: "your-host",
   sessionPath: "/client-app/",
   async: true,
-  cache: false,
+  cache: true,
   disableFormData: false
 });
 ```

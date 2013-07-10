@@ -11,7 +11,7 @@
 |options.sessionDomain|String||The session domain.<br />When using the cookie, this value is used as cookie domain.|
 |options.sessionPath|String||The session path.<br />When using the cookie, this value is used as cookie path.|
 |options.async|String||If true, use asynchronous XMLHttpRequest.<br />The default value is the true.|
-|options.cache|String||If false, add an additional parameter to request to avoid cache.<br />The default value is the false.|
+|options.cache|String||If false, add an additional parameter "&#x5F;" to request to avoid cache.<br />The default value is the true.|
 |options.disableFormData|String||If false, use FormData when available that.<br />The default value is the false.|
 
 ## Example
@@ -34,7 +34,7 @@ var api = new DataAPI({
   sessionDomain: "your-host",
   sessionPath: "/client-app/",
   async: true,
-  cache: false,
+  cache: true,
   disableFormData: false
 });
 ```

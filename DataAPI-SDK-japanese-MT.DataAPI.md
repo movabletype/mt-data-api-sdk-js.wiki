@@ -92,4 +92,4 @@ MT.DataAPIはMovable Type DataAPIにアクセスするためのオブジェク�
   [[error|DataAPI SDK japanese MT.DataAPI Event error]] |
   [[authorizationRequired|DataAPI SDK japanese MT.DataAPI Event authorizationRequired]]
 
-* [[実装の詳細|DataAPI SDK english MT.DataAPI Implementation notes]]
+* [[実装の詳細|DataAPI SDK japanese MT.DataAPI Implementation notes]]

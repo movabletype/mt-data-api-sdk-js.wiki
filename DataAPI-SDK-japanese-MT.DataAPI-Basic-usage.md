@@ -16,7 +16,7 @@ api.listEntries(siteId, function(response) {
     return;
   }
 
-  for (var i = 0; i < response.items; i++) {
+  for (var i = 0; i < response.items.length; i++) {
       var entry = response.items[i];
       // ブログ記事を表示
   }
@@ -55,7 +55,7 @@ api.getToken(function(response) {
       }
   
       // 未公開のブログ記事を閲覧する権限を持っていれば、記事一覧が取得されてる
-      for (var i = 0; i < response.items; i++) {
+      for (var i = 0; i < response.items.length; i++) {
           var entry = response.items[i];
           // ブログ記事を表示
       }

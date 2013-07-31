@@ -18,17 +18,17 @@
 
 ### 最小限のオプションを指定
 ```javascript
-var api = new DataAPI({
+var api = new MT.DataAPI({
   clientId: "your-client-id",
-  baseUrl:  "https://your-host/your-mt-api.cgi"
+  baseUrl:  "https://your-host/mt/mt-data-api.cgi"
 });
 ```
 
 ### 全てのオプションを指定
 ```javascript
-var api = new DataAPI({
+var api = new MT.DataAPI({
   clientId: "your-client-id",
-  baseUrl:  "https://your-host/your-mt-api.cgi",
+  baseUrl:  "https://your-host/mt/mt-data-api.cgi",
   format: "json",
   sessionStore: "cookie",
   sessionDomain: "your-host",
@@ -41,9 +41,9 @@ var api = new DataAPI({
 
 ### Node.js で利用する場合の指定
 ```javascript
-var api = new DataAPI({
+var api = new MT.DataAPI({
   clientId: "your-client-id",
-  baseUrl:  "https://your-host/your-mt-api.cgi",
+  baseUrl:  "https://your-host/mt/mt-data-api.cgi",
   sessionStore: "fs",
   sessionPath: "/home/your-login/.mt-data-api.json"
 });

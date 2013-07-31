@@ -18,7 +18,7 @@
 
 ### Specify minimal options.
 ```javascript
-var api = new DataAPI({
+var api = new MT.DataAPI({
   clientId: "your-client-id",
   baseUrl:  "https://your-host/your-mt-api.cgi"
 });
@@ -26,7 +26,7 @@ var api = new DataAPI({
 
 ### Specify all options explicitly.
 ```javascript
-var api = new DataAPI({
+var api = new MT.DataAPI({
   clientId: "your-client-id",
   baseUrl:  "https://your-host/your-mt-api.cgi",
   format: "json",
@@ -41,7 +41,7 @@ var api = new DataAPI({
 
 ### Using as a library for Node.js
 ```javascript
-var api = new DataAPI({
+var api = new MT.DataAPI({
   clientId: "your-client-id",
   baseUrl:  "https://your-host/your-mt-api.cgi",
   sessionStore: "fs",

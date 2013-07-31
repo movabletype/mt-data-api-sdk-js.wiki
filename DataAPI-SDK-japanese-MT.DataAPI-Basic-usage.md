@@ -5,8 +5,8 @@
 ステータスが「公開」にされているブログ記事などのデータは、以下のように簡単に取得することができます。
 
 ```javascript
-var api = new DataAPI({
-  baseUrl:  "https://your-host/your-mt-api.cgi",
+var api = new MT.DataAPI({
+  baseUrl:  "https://your-host/mt/mt-data-api.cgi",
   clientId: "your-client-id"
 });
 
@@ -28,8 +28,8 @@ api.listEntries(siteId, function(response) {
 ステータスが「未公開(原稿)」にされているブログ記事などの公開されていないデータは、取得する際に DataAPI の認証画面でユーザー名とパスワードによる認証を得る必要があります。
 
 ```javascript
-var api = new DataAPI({
-  baseUrl:  "https://your-host/your-mt-api.cgi",
+var api = new MT.DataAPI({
+  baseUrl:  "https://your-host/mt/mt-data-api.cgi",
   clientId: "your-client-id"
 });
 

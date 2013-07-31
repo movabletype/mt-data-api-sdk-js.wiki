@@ -16,7 +16,7 @@ api.listEntries(siteId, function(response) {
     return;
   }
 
-  for (var i = 0; i < response.items; i++) {
+  for (var i = 0; i < response.items.length; i++) {
       var entry = response.items[i];
       // Render an entry
   }
@@ -55,7 +55,7 @@ api.getToken(function(response) {
       }
   
       // Fetched a list of drafts if you have a permission reading these.
-      for (var i = 0; i < response.items; i++) {
+      for (var i = 0; i < response.items.length; i++) {
           var entry = response.items[i];
           // Render an entry
       }

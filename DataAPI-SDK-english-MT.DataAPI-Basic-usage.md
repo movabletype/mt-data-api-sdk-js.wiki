@@ -5,7 +5,7 @@
 You can fetch public data (e.g. published entry), without authorization.
 
 ```javascript
-var api = new DataAPI({
+var api = new MT.DataAPI({
   baseUrl:  "https://your-host/your-mt-api.cgi",
   clientId: "your-client-id"
 });
@@ -28,7 +28,7 @@ api.listEntries(siteId, function(response) {
 You can fetch private data, with authorization.
 
 ```javascript
-var api = new DataAPI({
+var api = new MT.DataAPI({
   baseUrl:  "https://your-host/your-mt-api.cgi",
   clientId: "your-client-id"
 });

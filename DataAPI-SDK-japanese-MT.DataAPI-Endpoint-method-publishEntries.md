@@ -1,9 +1,7 @@
 # publishEntries
 
 静的アーカイブを再構築します
-```text
-GET https://your-host/your-mt-api.cgi/v1/publish/entries
-```
+<div class="highlight"><pre>GET https://your-host/your-mt-api.cgi/v1/publish/entries <a href="https://github.com/movabletype/Documentation/wiki/data-api-publish-entries">詳細</a></pre></div>
  
 
 ## パラメータ

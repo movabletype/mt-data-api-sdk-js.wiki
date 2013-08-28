@@ -1,9 +1,7 @@
 # listPermissionsForUser
 
 指定したユーザーの権限一覧を取得します
-```text
-GET https://your-host/your-mt-api.cgi/v1/users/:user_id/permissions
-```
+<div class="highlight"><pre>GET https://your-host/your-mt-api.cgi/v1/users/:user_id/permissions <a href="https://github.com/movabletype/Documentation/wiki/data-api-permissions-list">詳細</a></pre></div>
  
 
 ## パラメータ

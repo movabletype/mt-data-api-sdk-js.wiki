@@ -1,9 +1,7 @@
 # listStatsVisitsForDate
 
 日付ごとの訪問者数の一覧を取得します
-```text
-GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/stats/date/visits
-```
+<div class="highlight"><pre>GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/stats/date/visits <a href="https://github.com/movabletype/Documentation/wiki/data-api-statistics-visitsfordate">詳細</a></pre></div>
  
 
 ## パラメータ

@@ -1,9 +1,7 @@
 # listEndpoints
 
 エンドポイントの一覧を取得します
-```text
-GET https://your-host/your-mt-api.cgi/v1/endpoints
-```
+<div class="highlight"><pre>GET https://your-host/your-mt-api.cgi/v1/endpoints <a href="https://github.com/movabletype/Documentation/wiki/data-api-system-listendpoints">詳細</a></pre></div>
  
 
 ## Parameters

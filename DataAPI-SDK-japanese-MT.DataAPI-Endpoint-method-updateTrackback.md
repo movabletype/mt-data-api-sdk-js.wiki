@@ -1,9 +1,7 @@
 # updateTrackback
 
 トラックバックを更新します
-```text
-PUT https://your-host/your-mt-api.cgi/v1/sites/:site_id/trackbacks/:ping_id
-```
+<div class="highlight"><pre>PUT https://your-host/your-mt-api.cgi/v1/sites/:site_id/trackbacks/:ping_id <a href="https://github.com/movabletype/Documentation/wiki/data-api-trackbacks-update">詳細</a></pre></div>
  
 
 ## パラメータ

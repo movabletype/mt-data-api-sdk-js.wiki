@@ -1,9 +1,7 @@
 # listCommentsForEntry
 
 指定したブログ記事のコメント一覧を取得します
-```text
-GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id/comments
-```
+<div class="highlight"><pre>GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id/comments <a href="https://github.com/movabletype/Documentation/wiki/data-api-comments-listbyentries">詳細</a></pre></div>
  
 
 ## パラメータ

@@ -1,16 +1,13 @@
 # getStatsProvider
 
 Retrieve a stats provider.
-```text
-GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/stats/provider
-```
+<div class="highlight"><pre>GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/stats/provider <a href="https://github.com/movabletype/Documentation/wiki/data-api-statistics-getprovider">Detail</a></pre></div>
  
 
 ## Parameters
 | Name | Type | Required | Description |
 |:-----|:-----|:--------:|:------------|
 |siteId | Number &#124; Object &#124; Function | yes | Site ID|
-|params | Object | no | Options|
 |callback | Function | no| |
 
 

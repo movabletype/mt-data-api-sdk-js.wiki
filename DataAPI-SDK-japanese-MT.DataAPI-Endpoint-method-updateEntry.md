@@ -1,9 +1,7 @@
 # updateEntry
 
 ブログ記事を更新します
-```text
-PUT https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id
-```
+<div class="highlight"><pre>PUT https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id <a href="https://github.com/movabletype/Documentation/wiki/data-api-entries-update">詳細</a></pre></div>
  
 
 ## パラメータ

@@ -1,9 +1,7 @@
 # createEntry
 
 ブログ記事を新規作成します
-```text
-POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries
-```
+<div class="highlight"><pre>POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries <a href="https://github.com/movabletype/Documentation/wiki/data-api-entries-insert">詳細</a></pre></div>
  
 
 ## パラメータ

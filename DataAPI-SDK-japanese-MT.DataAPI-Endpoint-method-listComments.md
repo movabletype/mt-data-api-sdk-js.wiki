@@ -1,9 +1,7 @@
 # listComments
 
 コメントの一覧を取得します
-```text
-GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/comments
-```
+<div class="highlight"><pre>GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/comments <a href="https://github.com/movabletype/Documentation/wiki/data-api-comments-list">詳細</a></pre></div>
  
 
 ## パラメータ

@@ -1,16 +1,13 @@
 # getStatsProvider
 
 指定したブログで設定済みのアクセス解析連携アドオンの情報を取得します
-```text
-GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/stats/provider
-```
+<div class="highlight"><pre>GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/stats/provider <a href="https://github.com/movabletype/Documentation/wiki/data-api-statistics-getprovider">詳細</a></pre></div>
  
 
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |
 |:-----|:-----|:--------:|:------------|
 |siteId | Number &#124; Object &#124; Function |&#42;| ブログID |
-|params | Object | | オプション |
 |callback | Function | | |
 
 

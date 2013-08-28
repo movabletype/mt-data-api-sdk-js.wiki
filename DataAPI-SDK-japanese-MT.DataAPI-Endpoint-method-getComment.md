@@ -1,9 +1,7 @@
 # getComment
 
 コメントのデータを取得します
-```text
-GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/comments/:comment_id
-```
+<div class="highlight"><pre>GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/comments/:comment_id <a href="https://github.com/movabletype/Documentation/wiki/data-api-comments-get">詳細</a></pre></div>
  
 
 ## パラメータ

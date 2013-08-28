@@ -1,9 +1,7 @@
 # listStatsVisitsForPath
 
 パスごとの訪問者数の一覧を取得します
-```text
-GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/stats/path/visits
-```
+<div class="highlight"><pre>GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/stats/path/visits <a href="https://github.com/movabletype/Documentation/wiki/data-api-statistics-visitsforpath">詳細</a></pre></div>
  
 
 ## パラメータ

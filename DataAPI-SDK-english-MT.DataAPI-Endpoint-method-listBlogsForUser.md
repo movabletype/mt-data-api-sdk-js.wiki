@@ -1,9 +1,7 @@
 # listBlogsForUser
 
 Retrieve a list of blogs for an user.
-```text
-GET https://your-host/your-mt-api.cgi/v1/users/:user_id/sites
-```
+<div class="highlight"><pre>GET https://your-host/your-mt-api.cgi/v1/users/:user_id/sites <a href="https://github.com/movabletype/Documentation/wiki/data-api-blogs-listbyuser">Detail</a></pre></div>
  
 
 ## Parameters

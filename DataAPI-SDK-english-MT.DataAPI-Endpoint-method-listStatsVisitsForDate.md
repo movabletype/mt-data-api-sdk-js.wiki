@@ -1,9 +1,7 @@
 # listStatsVisitsForDate
 
 Retrieve a list of visits stats for each date.
-```text
-GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/stats/date/visits
-```
+<div class="highlight"><pre>GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/stats/date/visits <a href="https://github.com/movabletype/Documentation/wiki/data-api-statistics-visitsfordate">Detail</a></pre></div>
  
 
 ## Parameters

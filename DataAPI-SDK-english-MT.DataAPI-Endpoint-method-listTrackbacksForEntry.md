@@ -1,9 +1,7 @@
 # listTrackbacksForEntry
 
 Retrieve a list of trackback pings for an entry.
-```text
-GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id/trackbacks
-```
+<div class="highlight"><pre>GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id/trackbacks <a href="https://github.com/movabletype/Documentation/wiki/data-api-trackbacks-listbyentries">Detail</a></pre></div>
  
 
 ## Parameters

@@ -1,9 +1,7 @@
 # listStatsPageviewsForDate
 
 Retrieve a list of pageviews stats for each date.
-```text
-GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/stats/date/pageviews
-```
+<div class="highlight"><pre>GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/stats/date/pageviews <a href="https://github.com/movabletype/Documentation/wiki/data-api-statistics-pageviewsfordate">Detail</a></pre></div>
  
 
 ## Parameters

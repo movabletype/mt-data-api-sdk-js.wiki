@@ -1,9 +1,7 @@
 # updateTrackback
 
 Update a trackback ping.
-```text
-PUT https://your-host/your-mt-api.cgi/v1/sites/:site_id/trackbacks/:ping_id
-```
+<div class="highlight"><pre>PUT https://your-host/your-mt-api.cgi/v1/sites/:site_id/trackbacks/:ping_id <a href="https://github.com/movabletype/Documentation/wiki/data-api-trackbacks-update">Detail</a></pre></div>
  
 
 ## Parameters

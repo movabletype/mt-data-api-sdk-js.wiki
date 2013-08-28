@@ -1,9 +1,7 @@
 # revokeAuthentication
 
 Invalidate current session. This is like logout.
-```text
-DELETE https://your-host/your-mt-api.cgi/v1/authentication
-```
+<div class="highlight"><pre>DELETE https://your-host/your-mt-api.cgi/v1/authentication <a href="https://github.com/movabletype/Documentation/wiki/data-api-authentication-revokeauthentication">Detail</a></pre></div>
  
 
 ## Parameters

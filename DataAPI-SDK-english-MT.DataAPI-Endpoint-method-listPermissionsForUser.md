@@ -1,9 +1,7 @@
 # listPermissionsForUser
 
 Retrieve a list of permissions for an user.
-```text
-GET https://your-host/your-mt-api.cgi/v1/users/:user_id/permissions
-```
+<div class="highlight"><pre>GET https://your-host/your-mt-api.cgi/v1/users/:user_id/permissions <a href="https://github.com/movabletype/Documentation/wiki/data-api-permissions-list">Detail</a></pre></div>
  
 
 ## Parameters

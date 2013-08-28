@@ -1,9 +1,7 @@
 # listStatsPageviewsForPath
 
 Retrieve a list of pageviews stats for each path.
-```text
-GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/stats/path/pageviews
-```
+<div class="highlight"><pre>GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/stats/path/pageviews <a href="https://github.com/movabletype/Documentation/wiki/data-api-statistics-pageviewsforpath">Detail</a></pre></div>
  
 
 ## Parameters

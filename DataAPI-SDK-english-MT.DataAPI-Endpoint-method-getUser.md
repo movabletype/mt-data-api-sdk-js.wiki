@@ -1,9 +1,7 @@
 # getUser
 
 Retrieve an user.
-```text
-GET https://your-host/your-mt-api.cgi/v1/users/:user_id
-```
+<div class="highlight"><pre>GET https://your-host/your-mt-api.cgi/v1/users/:user_id <a href="https://github.com/movabletype/Documentation/wiki/data-api-users-get">Detail</a></pre></div>
  
 
 ## Parameters

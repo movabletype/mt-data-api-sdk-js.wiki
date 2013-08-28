@@ -1,9 +1,7 @@
 # deleteEntry
 
 Delete an entry.
-```text
-DELETE https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id
-```
+<div class="highlight"><pre>DELETE https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id <a href="https://github.com/movabletype/Documentation/wiki/data-api-entries-delete">Detail</a></pre></div>
  
 
 ## Parameters

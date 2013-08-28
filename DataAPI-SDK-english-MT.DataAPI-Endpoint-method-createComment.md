@@ -1,9 +1,7 @@
 # createComment
 
 Create a new comment.
-```text
-POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id/comments
-```
+<div class="highlight"><pre>POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id/comments <a href="https://github.com/movabletype/Documentation/wiki/data-api-comments-insert">Detail</a></pre></div>
  
 
 ## Parameters

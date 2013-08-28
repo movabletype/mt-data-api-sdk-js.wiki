@@ -1,9 +1,7 @@
 # listCategories
 
 Retrieve a list of categories.
-```text
-GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/categories
-```
+<div class="highlight"><pre>GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/categories <a href="https://github.com/movabletype/Documentation/wiki/data-api-categories-list">Detail</a></pre></div>
  
 
 ## Parameters

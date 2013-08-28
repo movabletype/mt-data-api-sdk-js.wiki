@@ -1,9 +1,7 @@
 # listEntries
 
 Retrieve a list of entries.
-```text
-GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries
-```
+<div class="highlight"><pre>GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries <a href="https://github.com/movabletype/Documentation/wiki/data-api-entries-list">Detail</a></pre></div>
  
 
 ## Parameters

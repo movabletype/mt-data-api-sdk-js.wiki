@@ -1,9 +1,7 @@
 # updateUser
 
 Update an user.
-```text
-PUT https://your-host/your-mt-api.cgi/v1/users/:user_id
-```
+<div class="highlight"><pre>PUT https://your-host/your-mt-api.cgi/v1/users/:user_id <a href="https://github.com/movabletype/Documentation/wiki/data-api-users-update">Detail</a></pre></div>
  
 
 ## Parameters

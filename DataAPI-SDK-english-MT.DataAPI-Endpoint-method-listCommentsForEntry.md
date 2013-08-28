@@ -1,9 +1,7 @@
 # listCommentsForEntry
 
 Retrieve a list of comments for an entry.
-```text
-GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id/comments
-```
+<div class="highlight"><pre>GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id/comments <a href="https://github.com/movabletype/Documentation/wiki/data-api-comments-listbyentries">Detail</a></pre></div>
  
 
 ## Parameters

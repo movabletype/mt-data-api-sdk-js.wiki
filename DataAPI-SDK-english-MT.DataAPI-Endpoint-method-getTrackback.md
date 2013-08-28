@@ -1,9 +1,7 @@
 # getTrackback
 
 Retrieve a trackback ping.
-```text
-GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/trackbacks/:ping_id
-```
+<div class="highlight"><pre>GET https://your-host/your-mt-api.cgi/v1/sites/:site_id/trackbacks/:ping_id <a href="https://github.com/movabletype/Documentation/wiki/data-api-trackbacks-get">Detail</a></pre></div>
  
 
 ## Parameters

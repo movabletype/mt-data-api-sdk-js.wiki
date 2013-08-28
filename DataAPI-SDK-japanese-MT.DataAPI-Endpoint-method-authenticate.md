@@ -5,9 +5,7 @@ Webブラウザで認証を行う場合には、このメソッドを利用す�
 # authenticate
 
 新しいセッションを確立し、アクセストークンを取得します。このメソッドはいわゆる「ログイン」に相当する処理を行います。
-```text
-POST https://your-host/your-mt-api.cgi/v1/authentication
-```
+<div class="highlight"><pre>POST https://your-host/your-mt-api.cgi/v1/authentication <a href="https://github.com/movabletype/Documentation/wiki/data-api-authentication-authentication">詳細</a></pre></div>
 
 ## パラメータ
 | パラメータ名 | タイプ | 必須 | 説明 |

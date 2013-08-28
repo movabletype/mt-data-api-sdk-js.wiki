@@ -1,9 +1,7 @@
 # createComment 
 
 コメントを新規作成します
-```text
-POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id/comments
-```
+<div class="highlight"><pre>POST https://your-host/your-mt-api.cgi/v1/sites/:site_id/entries/:entry_id/comments <a href="https://github.com/movabletype/Documentation/wiki/data-api-comments-insert">詳細</a></pre></div>
  
 
 ## パラメータ

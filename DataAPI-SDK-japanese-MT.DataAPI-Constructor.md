@@ -13,7 +13,7 @@
 |options.async|String||真の場合、非同期でHTTPリクエストを送信します<br />デフォルト値は真です|
 |options.timeout|Number||HTTPリクエストのタイムアウトまでの時間をミリ秒で指定します<br />デフォルト値は設定されておらず、指定しない場合にはブラウザのデフォルトが利用されます|
 |options.withoutAuthorization|Boolean||真の場合、アクセストークンを取得済みでも認証用ヘッダをHTTPリクエストに含めず、未認証の状態でリクエストを行います<br />デフォルト値は偽です|
-|options.loadPluginEndpoints|Boolean||真の場合、オブジェクトのインスタンスを作成する際にData APIへリクエストを発行し、プラグインで拡張されたエンドポイントへアクセスするためのメソッドを自動で追加します<br />デフォルト値は真です|
+|options.loadPluginEndpoints|Boolean||真の場合、オブジェクトのインスタンスを作成する際にData APIへリクエストを発行し、プラグインで拡張されたエンドポイントへアクセスするためのメソッドを自動で追加します<br />デフォルト値は真です<br />(このオプションに偽を指定した場合にも、Data APIのコアで定義されているエンドポイントへアクセスするためのメソッドは利用できます)|
 |options.suppressResponseCodes|Boolean||真の場合、全てのHTTPリクエストに"suppressResponseCodes"パラメータを付加し、HTTPのレスポンスコードが200になるようにData APIに要求します<br />デフォルト値は設定されていません。指定しない場合にはXMLHttpRequestかIFRAMEで送信される場合には偽、XDomainRequestで送信される場合には真としてリクエストが送信されます|
 |options.crossOrigin|Boolean||真の場合、クロスオリジン向けの設定でHTTPリクエストが送信されます<br />デフォルト値は設定されておらず、指定しない場合には現在のdocumentのURLとbaseUrlから自動的に設定されます|
 |options.cache|String||偽の場合、HTTPリクエストにキャッシュを回避するためのパラメータ"&#x5F;"が自動で付加されます<br />デフォルト値は真です|

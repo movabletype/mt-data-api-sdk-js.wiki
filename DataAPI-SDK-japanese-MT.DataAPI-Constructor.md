@@ -39,6 +39,11 @@ var api = new MT.DataAPI({
   sessionDomain: "your-host",
   sessionPath: "/client-app/",
   async: true,
+  timeout: 1000,
+  withoutAuthorization: false,
+  loadPluginEndpoints: true,
+  suppressResponseCodes: false,
+  crossOrigin: false,
   cache: true,
   disableFormData: false
 });

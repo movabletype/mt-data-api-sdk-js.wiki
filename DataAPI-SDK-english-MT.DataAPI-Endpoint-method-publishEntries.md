@@ -26,6 +26,7 @@ api.publishEntries({ids: "1,2,3"}, function(response) {
   if (response.status === 'Rebuilding') {
     if (response.restIds) {
       // Rebuilding individual archives
+    }
     else {
       // Rebuilding index archives
     }

@@ -35,7 +35,6 @@ var api = new MT.DataAPI({
 
 api.getUser('me', function(response) {
   if (response.error) {
-
     if (response.error.code === 401) {
       // まだ認証されていない場合
 

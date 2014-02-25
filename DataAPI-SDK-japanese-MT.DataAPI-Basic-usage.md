@@ -101,9 +101,9 @@ else {
 }
 ```
 
-## Fetch private data (few request)
+## 閲覧するために認証が必要なデータを取得する (リクエスト最小版)
 
-Although some requests are needed before attestation in the previous version, you can also reduce request by writing as follows.
+前述の「閲覧するために認証が必要なデータを取得する」のコードでも問題はないのですが、以下のように書くとサーバーへのリクエストを最小限に抑えることができます。
 
 ```javascript
 var api = new MT.DataAPI({
@@ -117,12 +117,12 @@ function goToAuthorizationUrl() {
 }
 
 if (! this.getTokenData()) {
+  // トークンのデータを持っていない
   goToAuthorizationUrl();
 }
 
 api.getUser('me', function(response) {
   if (response.error) {
-
     if (response.error.code === 401) {
       // 以前取得したトークンが期限切れになっているなどの理由で再認証が必要
       goToAuthorizationUrl();

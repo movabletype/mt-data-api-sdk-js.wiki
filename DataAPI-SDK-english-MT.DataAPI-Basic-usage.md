@@ -117,12 +117,12 @@ function goToAuthorizationUrl() {
 }
 
 if (! this.getTokenData()) {
-    goToAuthorizationUrl();
+  // You do not have a token data yet.
+  goToAuthorizationUrl();
 }
 
 api.getUser('me', function(response) {
   if (response.error) {
-
     if (response.error.code === 401) {
       // Probably, your token has been expired
       goToAuthorizationUrl();

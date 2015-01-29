@@ -116,7 +116,7 @@ function goToAuthorizationUrl() {
   document.getElementById('login').href = api.getAuthorizationUrl(location.href);
 }
 
-if (! this.getTokenData()) {
+if (! api.getTokenData()) {
   // トークンのデータを持っていない
   goToAuthorizationUrl();
 }

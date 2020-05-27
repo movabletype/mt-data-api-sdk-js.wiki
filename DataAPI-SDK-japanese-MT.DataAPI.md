@@ -18,7 +18,7 @@ MT.DataAPIはMovable Type DataAPIにアクセスするためのオブジェク�
           [[getToken|DataAPI SDK japanese MT.DataAPI Endpoint method getToken]] |
           [[revokeToken|DataAPI SDK japanese MT.DataAPI Endpoint method revokeToken]] |
           [[revokeAuthentication|DataAPI SDK japanese MT.DataAPI Endpoint method revokeAuthentication]] |
-          [[authenticate|DataAPI SDK japanese MT.DataAPI Endpoint method authenticate]] |
+          [[authenticate|DataAPI SDK japanese MT.DataAPI Endpoint method authenticate]]
         * ユーザー<br />
           [[getUser|DataAPI SDK japanese MT.DataAPI Endpoint method getUser]] |
           [[updateUser|DataAPI SDK japanese MT.DataAPI Endpoint method updateUser]]
@@ -85,7 +85,7 @@ MT.DataAPIはMovable Type DataAPIにアクセスするためのオブジェク�
       [[getAuthorizationHeader|DataAPI SDK japanese MT.DataAPI Core method getAuthorizationHeader]] |
       [[bindEndpointParams|DataAPI SDK japanese MT.DataAPI Core method bindEndpointParams]] |
       [[newXMLHttpRequest|DataAPI SDK japanese MT.DataAPI Core method newXMLHttpRequest]] |
-      [[sendXMLHttpRequest|DataAPI SDK japanese MT.DataAPI Core method sendXMLHttpRequest]] |
+      [[sendXMLHttpRequest|DataAPI SDK japanese MT.DataAPI Core method sendXMLHttpRequest]]
 
 * イベント<br /><a id="Events"></a>
   [[initialize|DataAPI SDK japanese MT.DataAPI Event initialize]] |
